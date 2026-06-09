@@ -1,0 +1,40 @@
+<section class="financials section" id="financeiro">
+  <div class="container">
+    <div class="financials__header">
+      <p class="financials__eyebrow">Impacto Financeiro</p>
+      <h2 class="section-title">Números de uma cidade<br />com <span class="accent">~400 ônibus</span></h2>
+      <p class="section-subtitle" style="color: rgba(226,232,240,0.7)">
+        Estimativa para cidade de médio-grande porte. Valores a confirmar em prova de conceito com dados reais do município.
+      </p>
+    </div>
+
+    <div class="financials__stats" [class.financials__stats--animated]="animated">
+      @for (stat of stats; track stat.label) {
+        <div class="financials__stat">
+          <div class="financials__stat-icon">{{ stat.icon }}</div>
+          <div class="financials__stat-value">{{ stat.value }}</div>
+          <div class="financials__stat-label">{{ stat.label }}</div>
+          <div class="financials__stat-desc">{{ stat.description }}</div>
+        </div>
+      }
+    </div>
+
+    <div class="financials__table">
+      <h3>Composição dos resultados</h3>
+      <div class="financials__rows">
+        @for (row of costRows; track row.label) {
+          <div class="financials__row" [class]="'financials__row--' + row.type">
+            <span class="financials__row-label">{{ row.label }}</span>
+            <span class="financials__row-value">{{ row.value }}</span>
+          </div>
+        }
+      </div>
+    </div>
+
+    <div class="financials__note">
+      <span>ℹ️</span>
+      Benefícios incluem: economia em vistorias manuais (R$ 420k/ano), prevenção de danos ao pavimento (R$ 300k/ano)
+      e eficiência na manutenção da frota das concessionárias (R$ 240k/ano).
+    </div>
+  </div>
+</section>

@@ -1,0 +1,35 @@
+<section class="solution section" id="solucao">
+  <div class="container">
+    <div class="solution__header">
+      <p class="solution__eyebrow">Como Funciona</p>
+      <h2 class="section-title">Quatro passos para transformar<br /><span class="accent">ônibus em detectores de vias</span></h2>
+      <p class="section-subtitle">
+        Sem veículo de pesquisa dedicado. Sem equipe em campo. O mapa se atualiza sozinho, a cada passagem de ônibus.
+      </p>
+    </div>
+
+    <div class="solution__steps">
+      @for (step of steps; track step.number) {
+        <div class="solution__step">
+          <div class="solution__step-left">
+            <div class="solution__step-number">{{ step.number }}</div>
+            <div class="solution__step-line"></div>
+          </div>
+          <div class="solution__step-content">
+            <div class="solution__step-icon">{{ step.icon }}</div>
+            <div class="solution__step-text">
+              <h3>{{ step.title }}</h3>
+              <p class="solution__step-description">{{ step.description }}</p>
+              <p class="solution__step-detail">{{ step.detail }}</p>
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+
+    <div class="solution__event-preview">
+      <div class="solution__event-label">Exemplo de evento enviado (~1 KB)</div>
+      <pre class="solution__event-code"><code>{{ eventExample }}</code></pre>
+    </div>
+  </div>
+</section>

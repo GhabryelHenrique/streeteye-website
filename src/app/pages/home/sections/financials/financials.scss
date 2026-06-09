@@ -1,0 +1,163 @@
+@use '../../../../../styles/variables' as *;
+
+.financials {
+  background: $color-bg-dark;
+  color: $color-text-light;
+
+  &__header {
+    text-align: center;
+    margin-bottom: $spacing-3xl;
+  }
+
+  &__eyebrow {
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: $color-accent;
+    margin-bottom: $spacing-md;
+  }
+
+  &__stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: $spacing-lg;
+    margin-bottom: $spacing-3xl;
+
+    @media (max-width: $bp-lg) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (max-width: $bp-sm) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__stat {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: $radius-lg;
+    padding: $spacing-xl;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+
+    @for $i from 1 through 4 {
+      &:nth-child(#{$i}) {
+        transition-delay: #{($i - 1) * 0.1}s;
+      }
+    }
+
+    .financials__stats--animated & {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  &__stat-icon {
+    font-size: 32px;
+    margin-bottom: $spacing-sm;
+  }
+
+  &__stat-value {
+    font-size: clamp(24px, 3vw, 36px);
+    font-weight: 900;
+    color: $color-accent;
+    line-height: 1;
+    letter-spacing: -1px;
+    margin-bottom: 6px;
+  }
+
+  &__stat-label {
+    font-size: 14px;
+    font-weight: 700;
+    color: $color-text-white;
+    margin-bottom: 4px;
+  }
+
+  &__stat-desc {
+    font-size: 12px;
+    color: rgba($color-text-light, 0.5);
+    line-height: 1.5;
+  }
+
+  &__table {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: $radius-lg;
+    padding: $spacing-xl;
+    margin-bottom: $spacing-xl;
+
+    h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: rgba($color-text-light, 0.7);
+      margin-bottom: $spacing-lg;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-size: 12px;
+    }
+  }
+
+  &__rows {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-sm;
+  }
+
+  &__row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: $spacing-md $spacing-lg;
+    border-radius: $radius-sm;
+    gap: $spacing-md;
+
+    &--capex {
+      background: rgba($color-primary-light, 0.2);
+    }
+
+    &--opex {
+      background: rgba($color-danger, 0.1);
+    }
+
+    &--benefit {
+      background: rgba($color-success, 0.1);
+    }
+
+    &--net {
+      background: rgba($color-accent, 0.15);
+      border: 1px solid rgba($color-accent, 0.3);
+    }
+  }
+
+  &__row-label {
+    font-size: 14px;
+    color: rgba($color-text-light, 0.8);
+  }
+
+  &__row-value {
+    font-size: 16px;
+    font-weight: 800;
+    white-space: nowrap;
+
+    .financials__row--benefit & { color: $color-success; }
+    .financials__row--net & { color: $color-accent; }
+    .financials__row--capex & { color: rgba($color-text-light, 0.9); }
+    .financials__row--opex & { color: rgba($color-danger, 0.9); }
+  }
+
+  &__note {
+    display: flex;
+    gap: $spacing-sm;
+    align-items: flex-start;
+    font-size: 13px;
+    color: rgba($color-text-light, 0.4);
+    line-height: 1.6;
+
+    span {
+      flex-shrink: 0;
+    }
+  }
+}

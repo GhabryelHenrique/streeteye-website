@@ -1,0 +1,144 @@
+@use '../../../../../styles/variables' as *;
+
+.contact {
+  background: $color-bg-dark;
+  color: $color-text-light;
+  position: relative;
+  overflow: hidden;
+
+  &__bg-glow {
+    position: absolute;
+    bottom: -100px;
+    left: -100px;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba($color-primary, 0.3) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  &__content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: $spacing-3xl;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+
+    @media (max-width: $bp-lg) {
+      grid-template-columns: 1fr;
+      gap: $spacing-2xl;
+    }
+  }
+
+  &__eyebrow {
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: $color-accent;
+    margin-bottom: $spacing-md;
+  }
+
+  &__title {
+    color: $color-text-white;
+    margin-bottom: $spacing-xl;
+  }
+
+  &__desc {
+    font-size: 16px;
+    color: rgba($color-text-light, 0.7);
+    line-height: 1.7;
+    margin-bottom: $spacing-2xl;
+  }
+
+  &__links {
+    margin-bottom: $spacing-2xl;
+  }
+
+  &__btn {
+    font-size: 16px;
+    padding: 16px 32px;
+  }
+
+  &__compliance {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-md;
+  }
+
+  &__compliance-item {
+    display: flex;
+    gap: $spacing-md;
+    align-items: flex-start;
+
+    span:first-child {
+      font-size: 20px;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    strong {
+      display: block;
+      font-size: 13px;
+      color: $color-text-white;
+      margin-bottom: 2px;
+    }
+
+    p {
+      font-size: 12px;
+      color: rgba($color-text-light, 0.5);
+      line-height: 1.5;
+    }
+  }
+
+  &__card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: $radius-xl;
+    padding: $spacing-2xl;
+  }
+
+  &__card-icon {
+    font-size: 40px;
+    margin-bottom: $spacing-md;
+  }
+
+  h3 {
+    font-size: 22px;
+    font-weight: 800;
+    color: $color-text-white;
+    margin-bottom: $spacing-xl;
+  }
+
+  &__card-items {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-md;
+    margin-bottom: $spacing-xl;
+  }
+
+  &__card-item {
+    display: flex;
+    align-items: center;
+    gap: $spacing-md;
+    font-size: 14px;
+    color: rgba($color-text-light, 0.8);
+  }
+
+  &__card-item-icon {
+    color: $color-success;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  &__card-note {
+    background: rgba($color-accent, 0.15);
+    border: 1px solid rgba($color-accent, 0.3);
+    border-radius: $radius-sm;
+    padding: $spacing-md;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 700;
+    color: $color-accent;
+  }
+}

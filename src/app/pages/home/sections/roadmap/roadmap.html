@@ -1,0 +1,32 @@
+<section class="roadmap section" id="roadmap">
+  <div class="container">
+    <div class="roadmap__header">
+      <p class="roadmap__eyebrow">Roadmap</p>
+      <h2 class="section-title">Da prova de conceito à <span class="accent">escala regional</span></h2>
+      <p class="section-subtitle">Três fases com marcos mensuráveis do piloto em Uberlândia à expansão pelo Triângulo Mineiro.</p>
+    </div>
+
+    <div class="roadmap__timeline">
+      @for (phase of phases; track phase.title; let last = $last) {
+        <div class="roadmap__phase">
+          <div class="roadmap__phase-header">
+            <div class="roadmap__phase-dot"></div>
+            @if (!last) {
+              <div class="roadmap__phase-line"></div>
+            }
+          </div>
+          <div class="roadmap__phase-body">
+            <span class="roadmap__phase-period">{{ phase.period }}</span>
+            <h3 class="roadmap__phase-title">{{ phase.title }}</h3>
+            <span class="roadmap__phase-milestone">🏁 {{ phase.milestone }}</span>
+            <ul class="roadmap__phase-items">
+              @for (item of phase.items; track item) {
+                <li>{{ item }}</li>
+              }
+            </ul>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>

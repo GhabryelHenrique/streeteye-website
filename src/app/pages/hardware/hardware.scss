@@ -1,0 +1,365 @@
+@use '../../../styles/variables' as *;
+
+// -------------------------------------------------------------------------
+// Page wrapper
+// -------------------------------------------------------------------------
+
+.hw-page {
+  padding-top: 80px;
+}
+
+// -------------------------------------------------------------------------
+// Shared section styles
+// -------------------------------------------------------------------------
+
+.hw-section {
+  padding: $spacing-3xl 0;
+
+  &--light { background: $color-bg-light; }
+  &--dark  { background: $color-bg-dark; }
+}
+
+.hw-eyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: $color-accent;
+  margin-bottom: $spacing-md;
+
+  &--light { color: $color-accent-light; }
+}
+
+// -------------------------------------------------------------------------
+// Hero
+// -------------------------------------------------------------------------
+
+.hw-hero {
+  position: relative;
+  background: $color-bg-dark;
+  padding: 120px 0 96px;
+  overflow: hidden;
+
+  &__inner {
+    position: relative;
+    z-index: 1;
+    max-width: 760px;
+  }
+
+  &__badge {
+    display: inline-block;
+    background: rgba($color-success, 0.12);
+    color: $color-success;
+    border: 1px solid rgba($color-success, 0.35);
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    padding: 6px 16px;
+    border-radius: $radius-full;
+    margin-bottom: $spacing-lg;
+  }
+
+  &__title {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 800;
+    color: $color-text-white;
+    line-height: 1.1;
+    margin-bottom: $spacing-lg;
+  }
+
+  &__accent { color: $color-accent; }
+
+  &__subtitle {
+    font-size: 18px;
+    color: rgba($color-text-light, 0.8);
+    line-height: 1.65;
+    max-width: 600px;
+    margin-bottom: $spacing-xl;
+  }
+
+  &__ctas {
+    display: flex;
+    gap: $spacing-md;
+    flex-wrap: wrap;
+  }
+
+  &__gradient {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 80% 60% at 75% 50%, rgba($color-success, 0.12) 0%, transparent 70%),
+      radial-gradient(ellipse 40% 40% at 15% 75%, rgba($color-primary, 0.3) 0%, transparent 60%);
+    pointer-events: none;
+  }
+}
+
+// -------------------------------------------------------------------------
+// Trio (ver / pensar / reportar)
+// -------------------------------------------------------------------------
+
+.hw-trio {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: $spacing-xl;
+  margin-top: $spacing-2xl;
+
+  @media (max-width: $bp-md) { grid-template-columns: 1fr; }
+}
+
+.hw-trio__item {
+  text-align: center;
+  padding: $spacing-xl;
+  background: $color-bg-white;
+  border: 1px solid $color-border;
+  border-radius: $radius-md;
+  transition: box-shadow $transition-normal, border-color $transition-normal;
+
+  &:hover {
+    border-color: rgba($color-accent, 0.4);
+    box-shadow: $shadow-md;
+  }
+}
+
+.hw-trio__icon {
+  font-size: 40px;
+  margin-bottom: $spacing-md;
+}
+
+.hw-trio__item h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: $color-text-dark;
+  margin-bottom: $spacing-sm;
+}
+
+.hw-trio__item p {
+  font-size: 14px;
+  color: $color-text-muted;
+  line-height: 1.6;
+}
+
+// -------------------------------------------------------------------------
+// Specs table
+// -------------------------------------------------------------------------
+
+.hw-specs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: $spacing-2xl;
+  margin-top: $spacing-2xl;
+
+  @media (max-width: $bp-md) { grid-template-columns: 1fr; }
+}
+
+.hw-specs-col {
+  h3 {
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: $color-accent;
+    margin: $spacing-lg 0 $spacing-sm;
+
+    &:first-child { margin-top: 0; }
+  }
+}
+
+.hw-specs-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+
+  tr {
+    border-bottom: 1px solid $color-border;
+
+    &:last-child { border-bottom: none; }
+  }
+
+  td {
+    padding: 8px 0;
+    vertical-align: top;
+
+    &:first-child {
+      color: $color-text-muted;
+      font-weight: 500;
+      width: 48%;
+      padding-right: $spacing-md;
+    }
+
+    &:last-child {
+      color: $color-text-dark;
+      font-weight: 600;
+    }
+  }
+}
+
+// -------------------------------------------------------------------------
+// Install steps
+// -------------------------------------------------------------------------
+
+.hw-install {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: $spacing-xl;
+  margin-top: $spacing-2xl;
+
+  @media (max-width: $bp-md) { grid-template-columns: 1fr; }
+}
+
+.hw-install__step {
+  display: flex;
+  gap: $spacing-lg;
+}
+
+.hw-install__num {
+  font-size: 48px;
+  font-weight: 800;
+  color: rgba($color-primary, 0.15);
+  line-height: 1;
+  flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.hw-install__body {
+  h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: $color-text-dark;
+    margin-bottom: $spacing-sm;
+  }
+
+  p {
+    font-size: 14px;
+    color: $color-text-muted;
+    line-height: 1.6;
+  }
+}
+
+// -------------------------------------------------------------------------
+// Durability grid
+// -------------------------------------------------------------------------
+
+.hw-durability-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: $spacing-lg;
+  margin-top: $spacing-2xl;
+
+  @media (max-width: $bp-lg) { grid-template-columns: repeat(2, 1fr); }
+  @media (max-width: $bp-sm) { grid-template-columns: 1fr; }
+}
+
+.hw-durability-item {
+  text-align: center;
+
+  &__icon {
+    font-size: 36px;
+    margin-bottom: $spacing-md;
+  }
+
+  h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: $color-text-white;
+    margin-bottom: $spacing-sm;
+  }
+
+  p {
+    font-size: 13px;
+    color: rgba($color-text-light, 0.65);
+    line-height: 1.55;
+  }
+}
+
+// -------------------------------------------------------------------------
+// Supply cards
+// -------------------------------------------------------------------------
+
+.hw-supply-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: $spacing-xl;
+  margin-top: $spacing-2xl;
+
+  @media (max-width: $bp-md) { grid-template-columns: 1fr; }
+}
+
+.hw-supply-card {
+  padding: $spacing-xl;
+  border: 1px solid $color-border;
+  border-radius: $radius-md;
+  background: $color-bg-white;
+
+  &__phase {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: $color-text-muted;
+    margin-bottom: $spacing-lg;
+  }
+
+  ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+
+    li {
+      font-size: 14px;
+      color: $color-text-dark;
+      padding-left: 20px;
+      position: relative;
+      line-height: 1.5;
+
+      &::before {
+        content: '✓';
+        position: absolute;
+        left: 0;
+        color: $color-success;
+        font-weight: 700;
+      }
+    }
+  }
+
+  &--highlight {
+    border-color: rgba($color-accent, 0.5);
+    background: linear-gradient(135deg, rgba($color-primary, 0.04) 0%, rgba($color-accent, 0.04) 100%);
+    box-shadow: $shadow-md;
+
+    .hw-supply-card__phase { color: $color-accent; }
+  }
+}
+
+// -------------------------------------------------------------------------
+// CTA section
+// -------------------------------------------------------------------------
+
+.hw-cta-section {
+  background: linear-gradient(135deg, $color-bg-dark 0%, $color-primary 100%);
+  padding: $spacing-3xl 0;
+
+  &__inner { text-align: center; }
+
+  h2 {
+    font-size: clamp(1.5rem, 3vw, 2.25rem);
+    font-weight: 800;
+    color: $color-text-white;
+    margin-bottom: $spacing-md;
+  }
+
+  p {
+    font-size: 18px;
+    color: rgba($color-text-light, 0.75);
+    margin-bottom: $spacing-xl;
+  }
+
+  &__btns {
+    display: flex;
+    gap: $spacing-md;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}

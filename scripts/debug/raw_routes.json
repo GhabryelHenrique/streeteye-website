@@ -1,0 +1,1312 @@
+[
+  {
+    "id": "1:34216",
+    "shortName": "A803",
+    "longName": "Terminal Canaã - Jardim Manaaim (Via São Bento)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "A803 - Terminal Canaã - Jardim Manaaim (Via São Bento)"
+  },
+  {
+    "id": "1:34217",
+    "shortName": "A806",
+    "longName": "Terminal Canaã - Residencial Monte Hebron",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "A806 - Terminal Canaã - Residencial Monte Hebron"
+  },
+  {
+    "id": "1:34214",
+    "shortName": "A801",
+    "longName": "Terminal Canaã - Jardim Canaã",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "A801 - Terminal Canaã - Jardim Canaã"
+  },
+  {
+    "id": "1:34215",
+    "shortName": "A802",
+    "longName": "Terminal Canaã - Jardim Célia",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "A802 - Terminal Canaã - Jardim Célia"
+  },
+  {
+    "id": "1:34179",
+    "shortName": "A328",
+    "longName": "Terminal Santa Luzia / Laranjeiras (Via Avenida Iraque)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A328 - Terminal Santa Luzia | Laranjeiras (Via Avenida Iraque)"
+  },
+  {
+    "id": "1:34212",
+    "shortName": "A730",
+    "longName": "Terminal Dona Zulmira - Mansour (Nosso Lar)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "A730 - Terminal Dona Zulmira - Mansour (Nosso Lar)"
+  },
+  {
+    "id": "1:34213",
+    "shortName": "A743",
+    "longName": "Terminal Dona Zulmira - Taiaman",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "A743 - Terminal Dona Zulmira - Taiaman"
+  },
+  {
+    "id": "1:34210",
+    "shortName": "A722",
+    "longName": "Terminal Dona Zulmira - Guarani",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "A722 - Terminal Dona Zulmira - Guarani"
+  },
+  {
+    "id": "1:34177",
+    "shortName": "A326",
+    "longName": "Terminal Santa Luzia - São Jorge",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A326 - Terminal Santa Luzia - São Jorge"
+  },
+  {
+    "id": "1:34178",
+    "shortName": "A327",
+    "longName": "Terminal Santa Luzia - Seringueiras",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A327 - Terminal Santa Luzia - Seringueiras"
+  },
+  {
+    "id": "1:34211",
+    "shortName": "A726",
+    "longName": "Terminal Dona Zulmira - Tocantins",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "A726 - Terminal Dona Zulmira - Tocantins"
+  },
+  {
+    "id": "1:34218",
+    "shortName": "A820",
+    "longName": "Terminal Canaã - Jardim Holanda",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "A820 - Terminal Canaã - Jardim Holanda"
+  },
+  {
+    "id": "1:34219",
+    "shortName": "A821",
+    "longName": "Terminal Canaã - Jardim das Palmeiras (São Lucas)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "A821 - Terminal Canaã - Jardim das Palmeiras (São Lucas)"
+  },
+  {
+    "id": "1:34175",
+    "shortName": "A234",
+    "longName": "Terminal Umuarama - Minas Gerais",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A234 - Terminal Umuarama - Minas Gerais"
+  },
+  {
+    "id": "1:34176",
+    "shortName": "A324",
+    "longName": "Terminal Santa Luzia / Granada - Hospital Municipal",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A324 - Terminal Santa Luzia | Granada - Hospital Municipal"
+  },
+  {
+    "id": "1:34173",
+    "shortName": "A229",
+    "longName": "Terminal Umuarama – Ipanema",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A229 - Terminal Umuarama – Ipanema"
+  },
+  {
+    "id": "1:34174",
+    "shortName": "A230",
+    "longName": "Dom Almir - Terminal Umuarama",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A230 - Dom Almir - Terminal Umuarama"
+  },
+  {
+    "id": "1:34171",
+    "shortName": "A215",
+    "longName": "Terminal Umuarama / Setor Industrial (Anel Viário)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A215 - Terminal Umuarama | Setor Industrial (Anel Viário)"
+  },
+  {
+    "id": "1:34172",
+    "shortName": "A219",
+    "longName": "Terminal Umuarama – Coca-cola (Via Bosque dos Buritis)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A219 - Terminal Umuarama – Coca-cola (Via Bosque dos Buritis)"
+  },
+  {
+    "id": "1:34170",
+    "shortName": "A214",
+    "longName": "Terminal Umuarama / Bosque dos Buritis",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A214 - Terminal Umuarama | Bosque dos Buritis"
+  },
+  {
+    "id": "1:34227",
+    "shortName": "D281",
+    "longName": "Terminal Umuarama - Escola IFTM",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "D281 - Terminal Umuarama - Escola IFTM"
+  },
+  {
+    "id": "1:34228",
+    "shortName": "D481",
+    "longName": "Terminal Planalto - Miraporanga",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "D481 - Terminal Planalto - Miraporanga"
+  },
+  {
+    "id": "1:34225",
+    "shortName": "A839",
+    "longName": "Terminal Canaã – Residencial Pequis (Via Lago Azul)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "A839 - Terminal Canaã – Residencial Pequis (Via Lago Azul)"
+  },
+  {
+    "id": "1:34226",
+    "shortName": "D280",
+    "longName": "Terminal Umuarama – Cruzeiro dos Peixotos / Martinésia",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "D280 - Terminal Umuarama – Cruzeiro dos Peixotos | Martinésia"
+  },
+  {
+    "id": "1:34223",
+    "shortName": "A836",
+    "longName": "Terminal Canaã - Residencial Pêquis",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "A836 - Terminal Canaã - Residencial Pêquis"
+  },
+  {
+    "id": "1:34224",
+    "shortName": "A837",
+    "longName": "Terminal Canaã - Dom José Mauro",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "A837 - Terminal Canaã - Dom José Mauro"
+  },
+  {
+    "id": "1:34221",
+    "shortName": "A833",
+    "longName": "Terminal Canaã - Morada Nova",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "A833 - Terminal Canaã - Morada Nova"
+  },
+  {
+    "id": "1:34188",
+    "shortName": "A401",
+    "longName": "T.Planalto-Luizote III-(Natura/Ambev)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "A401 - T.Planalto-Luizote III-(Natura|Ambev)"
+  },
+  {
+    "id": "1:34222",
+    "shortName": "A835",
+    "longName": "Terminal Canaã - Douradinho",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "A835 - Terminal Canaã - Douradinho"
+  },
+  {
+    "id": "1:34189",
+    "shortName": "A402",
+    "longName": "Terminal Planalto - Jardim Europa (Via Rua Nápoles)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "A402 - Terminal Planalto - Jardim Europa (Via Rua Nápoles)"
+  },
+  {
+    "id": "1:36523",
+    "shortName": "T120",
+    "longName": "Terminal Umuarama - Luizote (Via Luizote III)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "T120 - Terminal Umuarama - Luizote (Via Luizote III)"
+  },
+  {
+    "id": "1:34229",
+    "shortName": "D682",
+    "longName": "Terminal Novo Mundo - Tapuirama",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "D682 - Terminal Novo Mundo - Tapuirama"
+  },
+  {
+    "id": "1:34186",
+    "shortName": "A364",
+    "longName": "Terminal Santa Luzia – Campus Glória (UFU)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A364 - Terminal Santa Luzia – Campus Glória (UFU)"
+  },
+  {
+    "id": "1:34187",
+    "shortName": "A365",
+    "longName": "Terminal Santa Luzia – Empresas BR050",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A365 - Terminal Santa Luzia – Empresas BR050"
+  },
+  {
+    "id": "1:34184",
+    "shortName": "A361",
+    "longName": "Terminal Santa Luzia – Penitenciária",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A361 - Terminal Santa Luzia – Penitenciária"
+  },
+  {
+    "id": "1:34185",
+    "shortName": "A362",
+    "longName": "Terminal Santa Luzia - Empresas MGC452",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A362 - Terminal Santa Luzia - Empresas MGC452"
+  },
+  {
+    "id": "1:34182",
+    "shortName": "A335",
+    "longName": "Terminal Santa Luzia – Aurora",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A335 - Terminal Santa Luzia – Aurora"
+  },
+  {
+    "id": "1:34183",
+    "shortName": "A339",
+    "longName": "Terminal Santa Luzia - São Gabriel",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A339 - Terminal Santa Luzia - São Gabriel"
+  },
+  {
+    "id": "1:34180",
+    "shortName": "A329",
+    "longName": "Terminal Santa Luzia / Laranjeiras (Via Jardim Sul)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A329 - Terminal Santa Luzia | Laranjeiras (Via Jardim Sul)"
+  },
+  {
+    "id": "1:34181",
+    "shortName": "A331",
+    "longName": "Terminal Santa Luzia - Shopping Park (Hospital Municipal)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A331 - Terminal Santa Luzia - Shopping Park (Hospital Municipal)"
+  },
+  {
+    "id": "1:34159",
+    "shortName": "A147",
+    "longName": "Terminal Central - Shopping Park",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A147 - Terminal Central - Shopping Park"
+  },
+  {
+    "id": "1:34157",
+    "shortName": "A145",
+    "longName": "Terminal Industrial – Maravilha",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A145 - Terminal Industrial – Maravilha"
+  },
+  {
+    "id": "1:34158",
+    "shortName": "A146",
+    "longName": "Liberdade / Terminal Central",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A146 - Liberdade | Terminal Central"
+  },
+  {
+    "id": "1:34155",
+    "shortName": "A142",
+    "longName": "Terminal Central – Uberlândia Shopping / UNITRI",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A142 - Terminal Central – Uberlândia Shopping | UNITRI"
+  },
+  {
+    "id": "1:34156",
+    "shortName": "A144",
+    "longName": "Terminal Central - Jardim Brasília",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A144 - Terminal Central - Jardim Brasília"
+  },
+  {
+    "id": "1:34153",
+    "shortName": "A133",
+    "longName": "Terminal Central - Jardins (Via Faculdade Anhanguera)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A133 - Terminal Central - Jardins (Via Faculdade Anhanguera)"
+  },
+  {
+    "id": "1:34154",
+    "shortName": "A137",
+    "longName": "Terminal Central - Shopping Park",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A137 - Terminal Central - Shopping Park"
+  },
+  {
+    "id": "1:34151",
+    "shortName": "A123",
+    "longName": "Maravilha (UAI Roosevelt) – Terminal Central",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A123 - Maravilha (UAI Roosevelt) – Terminal Central"
+  },
+  {
+    "id": "1:34152",
+    "shortName": "A131",
+    "longName": "Terminal Central - Faculdades (Setor Sul)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A131 - Terminal Central - Faculdades (Setor Sul)"
+  },
+  {
+    "id": "1:34205",
+    "shortName": "A630",
+    "longName": "Terminal Novo Mundo - Dom Almir (Sucupira)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A630 - Terminal Novo Mundo - Dom Almir (Sucupira)"
+  },
+  {
+    "id": "1:34206",
+    "shortName": "A681",
+    "longName": "Terminal Novo Mundo - Pq. das Andorinhas - Tenda dos Morenos",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A681 - Terminal Novo Mundo - Pq. das Andorinhas - Tenda dos Morenos"
+  },
+  {
+    "id": "1:34203",
+    "shortName": "A602",
+    "longName": "Terminal Novo Mundo - Morumbi (Via James Siqueira)",
+    "mode": "BUS",
+    "color": "#0277BD",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A602 - Terminal Novo Mundo - Morumbi (Via James Siqueira)"
+  },
+  {
+    "id": "1:34204",
+    "shortName": "A603",
+    "longName": "Terminal Novo Mundo - Morumbi (Via Rua Guaiaca)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A603 - Terminal Novo Mundo - Morumbi (Via Rua Guaiaca)"
+  },
+  {
+    "id": "1:34201",
+    "shortName": "A531",
+    "longName": "Terminal Industrial / Interfast (Spasso)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A531 - Terminal Industrial | Interfast (Spasso)"
+  },
+  {
+    "id": "1:34168",
+    "shortName": "A212",
+    "longName": "Terminal Umuarama - Custódio Pereira",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A212 - Terminal Umuarama - Custódio Pereira"
+  },
+  {
+    "id": "1:34169",
+    "shortName": "A213",
+    "longName": "Terminal Umuarama - Empresas Rodovia Neuza Rezende",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "A213 - Terminal Umuarama - Empresas Rodovia Neuza Rezende"
+  },
+  {
+    "id": "1:34202",
+    "shortName": "A601",
+    "longName": "Terminal Novo Mundo – Morumbi (Av. José M. Ribeiro)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A601 - Terminal Novo Mundo – Morumbi (Av. José M. Ribeiro)"
+  },
+  {
+    "id": "1:34166",
+    "shortName": "A208",
+    "longName": "Terminal Umuarama – Cruzeiro – Nossa Senhoras das Graças",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A208 - Terminal Umuarama – Cruzeiro – Nossa Senhoras das Graças"
+  },
+  {
+    "id": "1:34200",
+    "shortName": "A526",
+    "longName": "T. Industrial - Tocantins (Via Guarani)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A526 - T. Industrial - Tocantins (Via Guarani)"
+  },
+  {
+    "id": "1:34167",
+    "shortName": "A211",
+    "longName": "Terminal Umuarama – Aclimação (Via Clube Tangará)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "A211 - Terminal Umuarama – Aclimação (Via Clube Tangará)"
+  },
+  {
+    "id": "1:34209",
+    "shortName": "A705",
+    "longName": "Terminal Dona Zulmira - Tocantins (Via Talismã)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "A705 - Terminal Dona Zulmira - Tocantins (Via Talismã)"
+  },
+  {
+    "id": "1:34207",
+    "shortName": "A683",
+    "longName": "Terminal Novo Mundo - Marielza (Olhos D'agua)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A683 - Terminal Novo Mundo - Marielza (Olhos D'agua)"
+  },
+  {
+    "id": "1:34208",
+    "shortName": "A704",
+    "longName": "Terminal Planalto - Empresas BR365 (Via Terminal Dona Zulmira)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "A704 - Terminal Planalto - Empresas BR365 (Via Terminal Dona Zulmira)"
+  },
+  {
+    "id": "1:34164",
+    "shortName": "A161",
+    "longName": "Caça e Pesca / Terminal Central (Univercittá)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A161 - Caça e Pesca | Terminal Central (Univercittá)"
+  },
+  {
+    "id": "1:34165",
+    "shortName": "A162",
+    "longName": "Terminal Central – Via Cond. Unidnese / Univercittá",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A162 - Terminal Central – Via Cond. Unidnese | Univercittá"
+  },
+  {
+    "id": "1:34162",
+    "shortName": "A150",
+    "longName": "Osvaldo / Martins (UAI Martins) – Terminal Central",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A150 - Osvaldo | Martins (UAI Martins) – Terminal Central"
+  },
+  {
+    "id": "1:34160",
+    "shortName": "A148",
+    "longName": "Terminal Central - Shopping Park",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A148 - Terminal Central - Shopping Park"
+  },
+  {
+    "id": "1:34161",
+    "shortName": "A149",
+    "longName": "Terminal Central / Senai - Santa Rosa",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A149 - Terminal Central | Senai - Santa Rosa"
+  },
+  {
+    "id": "1:35093",
+    "shortName": "A363",
+    "longName": "Terminal Santa Luzia - Centro Empresarial Leste",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A363 - Terminal Santa Luzia - Centro Empresarial Leste"
+  },
+  {
+    "id": "1:34898",
+    "shortName": "T151",
+    "longName": "Terminal Industrial --Terminal Central",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "T151 - Terminal Industrial --Terminal Central"
+  },
+  {
+    "id": "1:34139",
+    "shortName": "A105",
+    "longName": "Terminal Santa Luzia - Terminal Central (Via Santa Mônica)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A105 - Terminal Santa Luzia - Terminal Central (Via Santa Mônica)"
+  },
+  {
+    "id": "1:34258",
+    "shortName": "T142",
+    "longName": "Terminal Planalto - Terminal Central (Via Rodoviária)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "T142 - Terminal Planalto - Terminal Central (Via Rodoviária)"
+  },
+  {
+    "id": "1:34138",
+    "shortName": "A100",
+    "longName": "Rodoviária – Terminal Central",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A100 - Rodoviária – Terminal Central"
+  },
+  {
+    "id": "1:34256",
+    "shortName": "T140",
+    "longName": "Terminal Planalto / Terminal Central (Via UAI Planalto)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "T140 - Terminal Planalto | Terminal Central (Via UAI Planalto)"
+  },
+  {
+    "id": "1:34257",
+    "shortName": "T141",
+    "longName": "Terminal Planalto - Terminal Central",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "T141 - Terminal Planalto - Terminal Central"
+  },
+  {
+    "id": "1:34254",
+    "shortName": "T127",
+    "longName": "T. Umuarama – T. Central (Via Ed. Fisica / DMAE)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "T127 - T. Umuarama – T. Central (Via Ed. Fisica | DMAE)"
+  },
+  {
+    "id": "1:34255",
+    "shortName": "T131",
+    "longName": "Terminal Santa Luzia - Terminal Central",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "T131 - Terminal Santa Luzia - Terminal Central"
+  },
+  {
+    "id": "1:34252",
+    "shortName": "T123",
+    "longName": "Granja Marileusa - Terminal Central (Via Terminal Umuarama)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "T123 - Granja Marileusa - Terminal Central (Via Terminal Umuarama)"
+  },
+  {
+    "id": "1:34253",
+    "shortName": "T126",
+    "longName": "Terminal Umuarama - Granja Marileusa (Via Condomínios)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "T126 - Terminal Umuarama - Granja Marileusa (Via Condomínios)"
+  },
+  {
+    "id": "1:34250",
+    "shortName": "T121",
+    "longName": "Terminal Umuarama - Luizote - Mansour",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "T121 - Terminal Umuarama - Luizote - Mansour"
+  },
+  {
+    "id": "1:34251",
+    "shortName": "T122",
+    "longName": "Terminal Umuarama - Terminal Central",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "T122 - Terminal Umuarama - Terminal Central"
+  },
+  {
+    "id": "1:34149",
+    "shortName": "A119",
+    "longName": "Patrimônio – Terminal Central",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A119 - Patrimônio – Terminal Central"
+  },
+  {
+    "id": "1:34146",
+    "shortName": "A115",
+    "longName": "Terminal Central - Saraiva (Via Vigilato Pereira)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A115 - Terminal Central - Saraiva (Via Vigilato Pereira)"
+  },
+  {
+    "id": "1:34147",
+    "shortName": "A116",
+    "longName": "Terminal Santa Luzia - Terminal Central (Via Santa Mônica)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A116 - Terminal Santa Luzia - Terminal Central (Via Santa Mônica)"
+  },
+  {
+    "id": "1:34144",
+    "shortName": "A113",
+    "longName": "Tibery - Terminal Central (Via Uai Tibery)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A113 - Tibery - Terminal Central (Via Uai Tibery)"
+  },
+  {
+    "id": "1:34145",
+    "shortName": "A114",
+    "longName": "Tibery – Terminal Central",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A114 - Tibery – Terminal Central"
+  },
+  {
+    "id": "1:34825",
+    "shortName": "A332",
+    "longName": "Terminal Santa Luzia - Laranjeiras (Colorado)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A332 - Terminal Santa Luzia - Laranjeiras (Colorado)"
+  },
+  {
+    "id": "1:34263",
+    "shortName": "T810",
+    "longName": "Terminal Canaã / Terminal Central (Via Jardim Holanda)",
+    "mode": "BUS",
+    "color": "#0277BD",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "T810 - Terminal Canaã | Terminal Central (Via Jardim Holanda)"
+  },
+  {
+    "id": "1:34142",
+    "shortName": "A109",
+    "longName": "Marta Helena – Terminal Central",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A109 - Marta Helena – Terminal Central"
+  },
+  {
+    "id": "1:34264",
+    "shortName": "T870",
+    "longName": "Terminal Canaã / Terminal Central (Via Nova Uberlândia)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "T870 - Terminal Canaã | Terminal Central (Via Nova Uberlândia)"
+  },
+  {
+    "id": "1:34143",
+    "shortName": "A110",
+    "longName": "Erlan – Terminal Central (Via São José)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A110 - Erlan – Terminal Central (Via São José)"
+  },
+  {
+    "id": "1:34140",
+    "shortName": "A106",
+    "longName": "Roosevelt – Terminal Central",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A106 - Roosevelt – Terminal Central"
+  },
+  {
+    "id": "1:34261",
+    "shortName": "T710",
+    "longName": "Terminal Dona Zulmira - Terminal Central (Martins)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "T710 - Terminal Dona Zulmira - Terminal Central (Martins)"
+  },
+  {
+    "id": "1:34141",
+    "shortName": "A107",
+    "longName": "Pacaembu – Terminal Central (UAI Roosevelt)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A107 - Pacaembu – Terminal Central (UAI Roosevelt)"
+  },
+  {
+    "id": "1:34262",
+    "shortName": "T711",
+    "longName": "Terminal Dona Zulmira - Terminal Central (Tubal Vilela)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "T711 - Terminal Dona Zulmira - Terminal Central (Tubal Vilela)"
+  },
+  {
+    "id": "1:34260",
+    "shortName": "T610",
+    "longName": "Terminal Novo Mundo - Terminal Central",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "T610 - Terminal Novo Mundo - Terminal Central"
+  },
+  {
+    "id": "1:34238",
+    "shortName": "I251",
+    "longName": "Terminal Industrial - Terminal Umuarama",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "I251 - Terminal Industrial - Terminal Umuarama"
+  },
+  {
+    "id": "1:34239",
+    "shortName": "I252",
+    "longName": "Terminal Industrial - Terminal Umuarama",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "I252 - Terminal Industrial - Terminal Umuarama"
+  },
+  {
+    "id": "1:34236",
+    "shortName": "I231",
+    "longName": "Terminal Santa Luzia - Terminal Umuarama",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "I231 - Terminal Santa Luzia - Terminal Umuarama"
+  },
+  {
+    "id": "1:34237",
+    "shortName": "I232",
+    "longName": "Terminal Santa Luzia – Terminal Umuarama (Tribunal de Justiça)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "I232 - Terminal Santa Luzia – Terminal Umuarama (Tribunal de Justiça)"
+  },
+  {
+    "id": "1:34234",
+    "shortName": "E710",
+    "longName": "Terminal Dona Zulmira - Terminal Central (EXPRESSO)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "E710 - Terminal Dona Zulmira - Terminal Central (EXPRESSO)"
+  },
+  {
+    "id": "1:35049",
+    "shortName": "A117",
+    "longName": "Terminal Central - Jardim Inconfidência (Via Griff Shopping)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A117 - Terminal Central - Jardim Inconfidência (Via Griff Shopping)"
+  },
+  {
+    "id": "1:34235",
+    "shortName": "E810",
+    "longName": "Terminal Canaã – Terminal Central (Semiexpresso)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "E810 - Terminal Canaã – Terminal Central (Semiexpresso)"
+  },
+  {
+    "id": "1:34199",
+    "shortName": "A512",
+    "longName": "Terminal Industrial / Distrito Industrial",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A512 - Terminal Industrial | Distrito Industrial"
+  },
+  {
+    "id": "1:34232",
+    "shortName": "E144",
+    "longName": "Jardim Brasília – Terminal Central – Semi Expresso",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "E144 - Jardim Brasília – Terminal Central – Semi Expresso"
+  },
+  {
+    "id": "1:34233",
+    "shortName": "E610",
+    "longName": "Terminal Novo Mundo - Terminal Central (Expresso)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "E610 - Terminal Novo Mundo - Terminal Central (Expresso)"
+  },
+  {
+    "id": "1:39805",
+    "shortName": "E611",
+    "longName": "Terminal Novo Mundo - Estação Shopping - Terminal Central",
+    "mode": "BUS",
+    "color": "#null",
+    "textColor": "#null",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "E611 - Terminal Novo Mundo - Estação Shopping - Terminal Central"
+  },
+  {
+    "id": "1:34190",
+    "shortName": "A403",
+    "longName": "Terminal Planalto - Jardim Europa (Via Avenida San Marino)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "A403 - Terminal Planalto - Jardim Europa (Via Avenida San Marino)"
+  },
+  {
+    "id": "1:34230",
+    "shortName": "E131",
+    "longName": "Terminal Santa Luzia - Terminal Central",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "E131 - Terminal Santa Luzia - Terminal Central"
+  },
+  {
+    "id": "1:34197",
+    "shortName": "A510",
+    "longName": "Terminal Industrial / Cargill",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A510 - Terminal Industrial | Cargill"
+  },
+  {
+    "id": "1:34231",
+    "shortName": "E141",
+    "longName": "Terminal Planalto - Terminal Central (Expresso)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "E141 - Terminal Planalto - Terminal Central (Expresso)"
+  },
+  {
+    "id": "1:34198",
+    "shortName": "A511",
+    "longName": "Terminal Industrial / Valparaíso",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "A511 - Terminal Industrial | Valparaíso"
+  },
+  {
+    "id": "1:34195",
+    "shortName": "A434",
+    "longName": "Terminal Planalto / Nova Tangará (Taperão)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A434 - Terminal Planalto | Nova Tangará (Taperão)"
+  },
+  {
+    "id": "1:34196",
+    "shortName": "A435",
+    "longName": "Terminal Planalto – Chácaras Oliveira",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "A435 - Terminal Planalto – Chácaras Oliveira"
+  },
+  {
+    "id": "1:34193",
+    "shortName": "A408",
+    "longName": "Terminal Planalto - Luizote IV",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "A408 - Terminal Planalto - Luizote IV"
+  },
+  {
+    "id": "1:34194",
+    "shortName": "A425",
+    "longName": "T. Planalto - Flávia Nunes",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A425 - T. Planalto - Flávia Nunes"
+  },
+  {
+    "id": "1:34191",
+    "shortName": "A405",
+    "longName": "Terminal Planalto / Cidade Verde / Jardim.Europa",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "A405 - Terminal Planalto | Cidade Verde | Jardim.Europa"
+  },
+  {
+    "id": "1:34192",
+    "shortName": "A407",
+    "longName": "Terminal Planalto - Mansour III (Via Fruta do Conde)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "A407 - Terminal Planalto - Mansour III (Via Fruta do Conde)"
+  },
+  {
+    "id": "1:34888",
+    "shortName": "I323",
+    "longName": "Terminal Umuarama - Terminal Santa Luzia (Expresso)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "I323 - Terminal Umuarama - Terminal Santa Luzia (Expresso)"
+  },
+  {
+    "id": "1:34247",
+    "shortName": "I850",
+    "longName": "Terminal Canaã – Terminal Industrial (Via T. Planalto / T. Dona Zulmira)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "I850 - Terminal Canaã – Terminal Industrial (Via T. Planalto | T. Dona Zulmira)"
+  },
+  {
+    "id": "1:34886",
+    "shortName": "A121",
+    "longName": "Terminal Central - Cidade Jardim",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "A121 - Terminal Central - Cidade Jardim"
+  },
+  {
+    "id": "1:34248",
+    "shortName": "T105",
+    "longName": "Terminal Planalto – Terminal Central (Mansour / Jardim Europa)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "T105 - Terminal Planalto – Terminal Central (Mansour | Jardim Europa)"
+  },
+  {
+    "id": "1:34245",
+    "shortName": "I480",
+    "longName": "Terminal Planalto - Terminal Canaã",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "I480 - Terminal Planalto - Terminal Canaã"
+  },
+  {
+    "id": "1:34246",
+    "shortName": "I741",
+    "longName": "T. Dona Zulmira – Luizote IV – T. Planalto",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "I741 - T. Dona Zulmira – Luizote IV – T. Planalto"
+  },
+  {
+    "id": "1:36267",
+    "shortName": "A631",
+    "longName": "Terminal Novo Mundo - Portal do Vale (Via Residencial Integração)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A631 - Terminal Novo Mundo - Portal do Vale (Via Residencial Integração)"
+  },
+  {
+    "id": "1:34244",
+    "shortName": "I360",
+    "longName": "Terminal Santa Luzia - Terminal Novo Mundo",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "I360 - Terminal Santa Luzia - Terminal Novo Mundo"
+  },
+  {
+    "id": "1:34889",
+    "shortName": "I341",
+    "longName": "Terminal Santa Luzia - Terminal Planalto",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "I341 - Terminal Santa Luzia - Terminal Planalto"
+  },
+  {
+    "id": "1:37351",
+    "shortName": "I470",
+    "longName": "Terminal Planalto - Terminal Dona Zulmira (Via Chácaras Tubalina e Quartel)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "SORRISO DE MINAS",
+    "uniqueName": "I470 - Terminal Planalto - Terminal Dona Zulmira (Via Chácaras Tubalina e Quartel)"
+  },
+  {
+    "id": "1:34241",
+    "shortName": "I267",
+    "longName": "Terminal Umuarama – Terminal Novo Mundo (Via BR 050)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "I267 - Terminal Umuarama – Terminal Novo Mundo (Via BR 050)"
+  },
+  {
+    "id": "1:34240",
+    "shortName": "I266",
+    "longName": "Terminal Umuarama - Terminal Novo Mundo",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "TRANSPORTE URBANO SÃO MIGUEL",
+    "uniqueName": "I266 - Terminal Umuarama - Terminal Novo Mundo"
+  },
+  {
+    "id": "1:35050",
+    "shortName": "A318",
+    "longName": "Terminal Santa Luzia - Pampulha (Estação 08 - São Francisco)",
+    "mode": "BUS",
+    "color": "#0277bd",
+    "textColor": "#FFFFFF",
+    "agencyName": "AUTOTRANS",
+    "uniqueName": "A318 - Terminal Santa Luzia - Pampulha (Estação 08 - São Francisco)"
+  }
+]

@@ -1,0 +1,226 @@
+<app-navbar />
+
+<main class="hw-page">
+
+  <!-- Hero -->
+  <section class="hw-hero">
+    <div class="container hw-hero__inner">
+      <div class="hw-hero__badge">Hardware</div>
+      <h1 class="hw-hero__title">
+        Dispositivo embarcado IoT<br />
+        <span class="hw-hero__accent">feito para a rua</span>
+      </h1>
+      <p class="hw-hero__subtitle">
+        Unidade compacta e resistente instalada em 15 minutos em qualquer ônibus.
+        Câmera frontal, GPS de alta precisão e processamento local —
+        sem obras, sem parada da frota.
+      </p>
+      <div class="hw-hero__ctas">
+        <a class="btn btn--primary" routerLink="/" fragment="contato">Solicitar comodato</a>
+        <a class="btn btn--outline-light" routerLink="/software">Ver Software →</a>
+      </div>
+    </div>
+    <div class="hw-hero__gradient"></div>
+  </section>
+
+  <!-- Device overview -->
+  <section class="hw-section hw-section--light">
+    <div class="container">
+      <p class="hw-eyebrow">Visão geral</p>
+      <h2 class="section-title">Um dispositivo, três funções</h2>
+
+      <div class="hw-trio">
+        <div class="hw-trio__item">
+          <div class="hw-trio__icon">👁️</div>
+          <h3>Ver</h3>
+          <p>Câmera de 2 MP com obturador global captura a via em 30 fps com baixa distorção, mesmo em alta velocidade.</p>
+        </div>
+        <div class="hw-trio__item">
+          <div class="hw-trio__icon">🧠</div>
+          <h3>Pensar</h3>
+          <p>Processador Edge com NPU executa o modelo de IA localmente. Nenhuma frame é transmitida — apenas eventos comprimidos.</p>
+        </div>
+        <div class="hw-trio__item">
+          <div class="hw-trio__icon">📡</div>
+          <h3>Reportar</h3>
+          <p>Modem 4G LTE integrado envia pacotes de ~1 KB via MQTT/TLS. Buffer local garante entrega mesmo sem sinal.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Specs -->
+  <section class="hw-section">
+    <div class="container">
+      <p class="hw-eyebrow">Especificações</p>
+      <h2 class="section-title">Ficha técnica</h2>
+
+      <div class="hw-specs-grid">
+        <div class="hw-specs-col">
+          <h3>Visão</h3>
+          <table class="hw-specs-table">
+            <tr><td>Sensor</td><td>1/2.8" CMOS global shutter</td></tr>
+            <tr><td>Resolução</td><td>1920 × 1080 px (Full HD)</td></tr>
+            <tr><td>Frame rate</td><td>30 fps</td></tr>
+            <tr><td>Campo de visão</td><td>120° horizontal</td></tr>
+            <tr><td>Lente</td><td>Foco fixo, anti-reflexo IR</td></tr>
+          </table>
+
+          <h3>Processamento</h3>
+          <table class="hw-specs-table">
+            <tr><td>SoC</td><td>Cortex-A55 quad-core + NPU 2 TOPS</td></tr>
+            <tr><td>RAM</td><td>2 GB LPDDR4</td></tr>
+            <tr><td>Armazenamento</td><td>16 GB eMMC (buffer local)</td></tr>
+            <tr><td>OS</td><td>Linux embarcado (Yocto)</td></tr>
+            <tr><td>Latência de inferência</td><td>&lt; 80 ms por frame</td></tr>
+          </table>
+        </div>
+
+        <div class="hw-specs-col">
+          <h3>Conectividade</h3>
+          <table class="hw-specs-table">
+            <tr><td>Celular</td><td>4G LTE Cat-4 (nano-SIM)</td></tr>
+            <tr><td>Wi-Fi</td><td>802.11 b/g/n (2,4 GHz)</td></tr>
+            <tr><td>GPS/GNSS</td><td>GPS + GLONASS, CEP 2,5 m</td></tr>
+            <tr><td>Protocolo</td><td>MQTT over TLS 1.3</td></tr>
+          </table>
+
+          <h3>Mecânica & elétrica</h3>
+          <table class="hw-specs-table">
+            <tr><td>Alimentação</td><td>12–24 V DC (padrão veicular)</td></tr>
+            <tr><td>Consumo</td><td>&lt; 8 W em operação</td></tr>
+            <tr><td>Temperatura</td><td>−10 °C a +65 °C</td></tr>
+            <tr><td>Proteção</td><td>IP54 (poeira e respingos)</td></tr>
+            <tr><td>Dimensões</td><td>120 × 80 × 45 mm</td></tr>
+            <tr><td>Peso</td><td>310 g</td></tr>
+            <tr><td>Fixação</td><td>Suporte de painel, sem furação</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Instalação -->
+  <section class="hw-section hw-section--light">
+    <div class="container">
+      <p class="hw-eyebrow">Instalação</p>
+      <h2 class="section-title">Pronto em 15 minutos</h2>
+      <p class="section-subtitle">
+        Sem obra, sem parada prolongada. A instalação é feita pelo próprio motorista ou
+        técnico de garagem com um guia passo a passo no app.
+      </p>
+
+      <div class="hw-install">
+        <div class="hw-install__step">
+          <div class="hw-install__num">01</div>
+          <div class="hw-install__body">
+            <h3>Fixar o suporte</h3>
+            <p>Suporte adesivo de dupla face industrial no painel — sem furos, sem cola permanente. Aguenta 5 kg de tração.</p>
+          </div>
+        </div>
+        <div class="hw-install__step">
+          <div class="hw-install__num">02</div>
+          <div class="hw-install__body">
+            <h3>Conectar energia</h3>
+            <p>Cabo de alimentação no acendedor de cigarro ou direto no barramento de 12 V da cabine. Fusível integrado.</p>
+          </div>
+        </div>
+        <div class="hw-install__step">
+          <div class="hw-install__num">03</div>
+          <div class="hw-install__body">
+            <h3>Inserir SIM e ligar</h3>
+            <p>Nano-SIM pré-configurada incluída no kit. O dispositivo inicializa, conecta e começa a reportar automaticamente.</p>
+          </div>
+        </div>
+        <div class="hw-install__step">
+          <div class="hw-install__num">04</div>
+          <div class="hw-install__body">
+            <h3>Ativar no dashboard</h3>
+            <p>O gestor da frota vincula o número de série ao veículo no painel web. Em 2 minutos o ônibus aparece no mapa.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Durabilidade -->
+  <section class="hw-section hw-section--dark">
+    <div class="container">
+      <p class="hw-eyebrow hw-eyebrow--light">Durabilidade</p>
+      <h2 class="section-title section-title--light">Construído para Uberlândia</h2>
+
+      <div class="hw-durability-grid">
+        <div class="hw-durability-item">
+          <div class="hw-durability-item__icon">🌡️</div>
+          <h3>Calor extremo</h3>
+          <p>Opera até +65 °C — painel de ônibus em dia de sol pode ultrapassar 60 °C.</p>
+        </div>
+        <div class="hw-durability-item">
+          <div class="hw-durability-item__icon">💧</div>
+          <h3>Umidade e poeira</h3>
+          <p>Proteção IP54 resiste a respingos d'água e poeira de vias de terra batida.</p>
+        </div>
+        <div class="hw-durability-item">
+          <div class="hw-durability-item__icon">🛣️</div>
+          <h3>Vibração e impacto</h3>
+          <p>Certificado MIL-STD-810H para vibração — testado em ruas com buracos do próprio sistema de detecção.</p>
+        </div>
+        <div class="hw-durability-item">
+          <div class="hw-durability-item__icon">⚡</div>
+          <h3>Picos de tensão</h3>
+          <p>Circuito de proteção contra transiêntes de 40 V — comum em barramentos de ônibus com alternadores velhos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modelo de fornecimento -->
+  <section class="hw-section hw-section--light">
+    <div class="container">
+      <p class="hw-eyebrow">Modelo de fornecimento</p>
+      <h2 class="section-title">Hardware como serviço</h2>
+      <p class="section-subtitle">
+        Sem CAPEX para a prefeitura. O dispositivo é fornecido em comodato durante o piloto de 90 dias.
+        Manutenção, reposição e atualizações de firmware são responsabilidade da StreetEye AI.
+      </p>
+
+      <div class="hw-supply-cards">
+        <div class="hw-supply-card">
+          <div class="hw-supply-card__phase">Piloto 90 dias</div>
+          <ul>
+            <li>Dispositivos em comodato (sem custo de hardware)</li>
+            <li>SIM card com dados incluído</li>
+            <li>Instalação e treinamento da equipe</li>
+            <li>Suporte técnico remoto 24/5</li>
+            <li>Relatórios de anomalias semanais</li>
+          </ul>
+        </div>
+        <div class="hw-supply-card hw-supply-card--highlight">
+          <div class="hw-supply-card__phase">Contrato anual</div>
+          <ul>
+            <li>Assinatura mensal por dispositivo ativo</li>
+            <li>Hardware substituído em caso de falha (&lt; 48 h)</li>
+            <li>Atualizações de modelo de IA sem custo adicional</li>
+            <li>Dashboard e API REST incluídos</li>
+            <li>SLA de 99,5 % de disponibilidade</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="hw-cta-section">
+    <div class="container hw-cta-section__inner">
+      <h2>Instale nos primeiros ônibus ainda este mês</h2>
+      <p>Entre em contato e planejamos o piloto juntos — sem burocracia, sem obra.</p>
+      <div class="hw-cta-section__btns">
+        <a class="btn btn--accent" routerLink="/" fragment="contato">Fale Conosco</a>
+        <a class="btn btn--outline-light" routerLink="/software">Conhecer o Software →</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<app-footer />
