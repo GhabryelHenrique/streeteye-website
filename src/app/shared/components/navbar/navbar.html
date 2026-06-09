@@ -1,0 +1,57 @@
+<nav class="navbar" [class.navbar--scrolled]="scrolled()">
+  <div class="container navbar__inner">
+
+    <!-- Logo -->
+    <a class="navbar__logo" routerLink="/">
+      <img src="/logo.png" alt="StreetEye AI" class="navbar__logo-img" />
+    </a>
+
+    <!-- Desktop + mobile overlay links -->
+    <ul class="navbar__links" [class.navbar__links--open]="menuOpen()">
+
+      <!-- Solução dropdown -->
+      <li class="navbar__item navbar__item--has-drop"
+          (mouseenter)="openDropdown()"
+          (mouseleave)="closeDropdown()">
+        <a class="navbar__drop-toggle" (click)="dropdownOpen.update(v => !v)">
+          Solução <span class="navbar__chevron" [class.navbar__chevron--open]="dropdownOpen()">&#8964;</span>
+        </a>
+        <div class="navbar__dropdown" [class.navbar__dropdown--open]="dropdownOpen()">
+          <a routerLink="/software" class="navbar__drop-item" (click)="closeMenu()">
+            <span class="navbar__drop-icon">⚡</span>
+            <span class="navbar__drop-text">
+              <strong>Software</strong>
+              <small>Edge AI e pipeline de dados</small>
+            </span>
+          </a>
+          <a routerLink="/hardware" class="navbar__drop-item" (click)="closeMenu()">
+            <span class="navbar__drop-icon">🔧</span>
+            <span class="navbar__drop-text">
+              <strong>Hardware</strong>
+              <small>Dispositivo embarcado IoT</small>
+            </span>
+          </a>
+        </div>
+      </li>
+
+      <!-- Mobile: flat links for sub-pages -->
+      <li class="navbar__item navbar__item--mobile-only">
+        <a routerLink="/software" (click)="closeMenu()">Software</a>
+      </li>
+      <li class="navbar__item navbar__item--mobile-only">
+        <a routerLink="/hardware" (click)="closeMenu()">Hardware</a>
+      </li>
+
+      <li class="navbar__item"><a (click)="goTo('tecnologia')">Tecnologia</a></li>
+      <li class="navbar__item"><a (click)="goTo('mapa')">Mapa</a></li>
+      <li class="navbar__item"><a (click)="goTo('piloto')">Piloto</a></li>
+      <li class="navbar__item">
+        <a class="btn btn--primary navbar__cta" (click)="goTo('contato')">Fale Conosco</a>
+      </li>
+    </ul>
+
+    <button class="navbar__burger" (click)="toggleMenu()" [attr.aria-expanded]="menuOpen()">
+      <span [class.open]="menuOpen()"></span>
+    </button>
+  </div>
+</nav>

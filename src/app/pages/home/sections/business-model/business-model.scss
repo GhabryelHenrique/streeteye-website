@@ -1,0 +1,196 @@
+@use '../../../../../styles/variables' as *;
+
+.bmodel {
+  background: $color-bg-light;
+
+  &__header {
+    text-align: center;
+    margin-bottom: $spacing-3xl;
+  }
+
+  &__eyebrow {
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: $color-accent;
+    margin-bottom: $spacing-md;
+  }
+
+  .section-subtitle {
+    margin: 0 auto;
+  }
+
+  &__cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: $spacing-xl;
+    margin-bottom: $spacing-3xl;
+
+    @media (max-width: $bp-md) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__card {
+    background: $color-bg-white;
+    border: 2px solid $color-border;
+    border-radius: $radius-lg;
+    padding: $spacing-xl;
+    position: relative;
+    transition: all $transition-normal;
+
+    &:hover {
+      transform: translateY(-4px);
+      box-shadow: $shadow-lg;
+    }
+
+    &--b2g {
+      border-color: $color-primary;
+    }
+
+    &--b2b {
+      border-color: $color-border;
+    }
+
+    h3 {
+      font-size: 20px;
+      font-weight: 800;
+      color: $color-text-dark;
+      margin-bottom: 4px;
+    }
+
+    ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: $spacing-sm;
+      margin-bottom: $spacing-lg;
+
+      li {
+        font-size: 14px;
+        color: $color-text-muted;
+        padding-left: 18px;
+        position: relative;
+        line-height: 1.5;
+
+        &::before {
+          content: '→';
+          position: absolute;
+          left: 0;
+          color: $color-accent;
+          font-weight: 700;
+        }
+      }
+    }
+  }
+
+  &__card-tag {
+    position: absolute;
+    top: -12px;
+    left: $spacing-lg;
+    background: $color-primary;
+    color: $color-text-white;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 4px 10px;
+    border-radius: $radius-full;
+    text-transform: uppercase;
+
+    .bmodel__card--b2b & {
+      background: $color-text-muted;
+    }
+  }
+
+  &__card-icon {
+    font-size: 36px;
+    margin-bottom: $spacing-md;
+    margin-top: $spacing-sm;
+    line-height: 1;
+  }
+
+  &__card-subtitle {
+    font-size: 12px;
+    color: $color-text-muted;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: $spacing-lg;
+  }
+
+  &__card-note {
+    background: $color-bg-light;
+    border-left: 3px solid $color-accent;
+    padding: $spacing-sm $spacing-md;
+    font-size: 13px;
+    color: $color-text-dark;
+    font-weight: 500;
+    border-radius: 0 $radius-sm $radius-sm 0;
+  }
+
+  &__projection {
+    background: $color-bg-white;
+    border: 1px solid $color-border;
+    border-radius: $radius-lg;
+    padding: $spacing-xl;
+
+    h3 {
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: $color-text-muted;
+      margin-bottom: $spacing-xl;
+    }
+  }
+
+  &__projection-rows {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-md;
+  }
+
+  &__projection-row {
+    display: grid;
+    grid-template-columns: 60px 200px 1fr auto;
+    align-items: center;
+    gap: $spacing-md;
+
+    @media (max-width: $bp-md) {
+      grid-template-columns: 60px 1fr auto;
+
+      .bmodel__projection-bar {
+        display: none;
+      }
+    }
+  }
+
+  &__projection-period {
+    font-size: 13px;
+    font-weight: 800;
+    color: $color-primary;
+    white-space: nowrap;
+  }
+
+  &__projection-detail {
+    font-size: 13px;
+    color: $color-text-muted;
+    white-space: nowrap;
+  }
+
+  &__projection-bar {
+    height: 8px;
+    background: linear-gradient(90deg, $color-primary, $color-accent);
+    border-radius: $radius-full;
+    transition: width $transition-slow;
+  }
+
+  &__projection-value {
+    font-size: 15px;
+    font-weight: 800;
+    color: $color-text-dark;
+    white-space: nowrap;
+    text-align: right;
+  }
+}

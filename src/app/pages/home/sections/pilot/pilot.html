@@ -1,0 +1,43 @@
+<section class="pilot section" id="piloto">
+  <div class="container">
+    <div class="pilot__header">
+      <p class="pilot__eyebrow">Proposta de Piloto</p>
+      <h2 class="section-title">90 dias de comodato.<br /><span class="accent">Risco zero para o município.</span></h2>
+      <p class="section-subtitle" style="color: rgba(226,232,240,0.7)">
+        Instalamos o hardware sem custo de aquisição. Ao final, o município tem dados reais para decidir pelo contrato definitivo.
+      </p>
+    </div>
+
+    <div class="pilot__steps">
+      @for (step of steps; track step.number) {
+        <div class="pilot__step">
+          <div class="pilot__step-number">{{ step.number }}</div>
+          <h3 class="pilot__step-title">{{ step.title }}</h3>
+          <p class="pilot__step-desc">{{ step.description }}</p>
+        </div>
+      }
+    </div>
+
+    <div class="pilot__highlight">
+      <div class="pilot__highlight-left">
+        <h3>Por que Uberlândia primeiro?</h3>
+        <ul>
+          <li>🗺️ <strong>Avenidas de alto fluxo</strong> — João Naves de Ávila e Rondon Pacheco como eixos prioritários</li>
+          <li>🤝 <strong>Raízes locais</strong> — equipe com conhecimento do território e da gestão municipal</li>
+          <li>🏆 <strong>Referência regional</strong> — ser a primeira cidade do Triângulo Mineiro com manutenção preditiva de vias</li>
+          <li>📡 <strong>Ecossistema de inovação</strong> — acesso a hubs, universidades e operadoras para acelerar o piloto</li>
+        </ul>
+      </div>
+      <div class="pilot__highlight-right">
+        <div class="pilot__cta-card">
+          <div class="pilot__cta-icon">🤝</div>
+          <h4>Pronto para conversar?</h4>
+          <p>Reunião de 30 minutos para alinhar escopo do piloto, eixos prioritários e formato de integração.</p>
+          <a href="mailto:contato@streeteye.ai" class="btn btn--primary">
+            Agendar Reunião
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

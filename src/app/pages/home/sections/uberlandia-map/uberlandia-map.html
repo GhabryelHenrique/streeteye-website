@@ -1,0 +1,74 @@
+<section class="umap section" id="mapa">
+  <div class="container">
+    <div class="umap__header">
+      <p class="umap__eyebrow">Mapa de Uberlândia</p>
+      <h2 class="section-title">Rotas de ônibus de <span class="accent">Uberlândia</span></h2>
+      <p class="section-subtitle">
+        131 linhas reais do transporte público via SETTRAN — corredores onde StreetEye monitoraria
+        o estado das vias diariamente. Clique em uma linha para navegar.
+      </p>
+    </div>
+  </div>
+
+  <div class="umap__map-wrapper">
+    <div #mapContainer class="umap__leaflet-container"></div>
+
+    @if (loading()) {
+      <div class="umap__overlay umap__overlay--loading">
+        <div class="umap__spinner"></div>
+        <span>Carregando 131 rotas…</span>
+      </div>
+    }
+
+    @if (error()) {
+      <div class="umap__overlay umap__overlay--error">
+        <span>⚠️</span>
+        <span>Não foi possível carregar as rotas</span>
+      </div>
+    }
+
+    <div class="umap__legend">
+      <div class="umap__legend-item">
+        <span class="umap__legend-terminal-dot"></span>
+        Terminais de ônibus
+      </div>
+      <div class="umap__legend-item">
+        <span class="umap__legend-line"></span>
+        Linhas SETTRAN ({{ routes().length }})
+      </div>
+      <span class="umap__legend-source">
+        &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>
+        &amp; <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a>
+      </span>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="umap__routes-header">
+      <span class="umap__routes-count">{{ routes().length }} linhas</span>
+      <span class="umap__routes-hint">Clique para centralizar · 👁 para ocultar</span>
+    </div>
+
+    <div class="umap__routes">
+      @for (route of routes(); track route.id) {
+        <button
+          type="button"
+          class="umap__route-chip"
+          [class.umap__route-chip--hidden]="!route.visible"
+          [style.--rc]="route.color"
+          (click)="flyToRoute(route)"
+          [title]="route.name"
+        >
+          <span class="umap__route-swatch"></span>
+          <span class="umap__route-ref">{{ route.ref }}</span>
+          <button
+            type="button"
+            class="umap__route-eye"
+            [title]="route.visible ? 'Ocultar' : 'Mostrar'"
+            (click)="$event.stopPropagation(); toggleRoute(route)"
+          >{{ route.visible ? '👁' : '🚫' }}</button>
+        </button>
+      }
+    </div>
+  </div>
+</section>

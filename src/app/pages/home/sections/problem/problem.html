@@ -1,0 +1,26 @@
+<section class="problem section" id="problema">
+  <div class="container">
+    <div class="problem__header">
+      <p class="problem__eyebrow">O Problema</p>
+      <h2 class="section-title">A manutenção viária ainda é <span class="accent">reativa</span></h2>
+      <p class="section-subtitle">
+        Prefeituras dependem de reclamações, vistorias manuais e acidentes para descobrir que uma via está
+        em mau estado — todas formas lentas e caras de gestão de infraestrutura urbana.
+      </p>
+    </div>
+
+    <div class="problem__cards">
+      @for (p of problems; track p.title) {
+        <div class="problem__card">
+          <div class="problem__card-icon">{{ p.icon }}</div>
+          <div class="problem__card-stat">
+            <span class="problem__card-stat-value">{{ p.stat }}</span>
+            <span class="problem__card-stat-label">{{ p.statLabel }}</span>
+          </div>
+          <h3 class="problem__card-title">{{ p.title }}</h3>
+          <p class="problem__card-desc">{{ p.description }}</p>
+        </div>
+      }
+    </div>
+  </div>
+</section>

@@ -1,0 +1,164 @@
+@use '../../../../../styles/variables' as *;
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  background: $color-bg-dark;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding-top: 80px;
+
+  &__bg-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 60px 60px;
+    pointer-events: none;
+  }
+
+  &__glow {
+    position: absolute;
+    top: 20%;
+    right: 10%;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba($color-accent, 0.12) 0%, transparent 70%);
+    pointer-events: none;
+
+    @media (max-width: $bp-md) {
+      width: 300px;
+      height: 300px;
+      top: 10%;
+      right: -50px;
+    }
+  }
+
+  &__content {
+    position: relative;
+    z-index: 1;
+    padding-top: $spacing-2xl;
+    padding-bottom: $spacing-3xl;
+  }
+
+  &__badge {
+    display: inline-flex;
+    align-items: center;
+    gap: $spacing-sm;
+    background: rgba($color-accent, 0.12);
+    border: 1px solid rgba($color-accent, 0.3);
+    color: $color-accent;
+    padding: 6px 16px;
+    border-radius: $radius-full;
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: $spacing-xl;
+    letter-spacing: 0.3px;
+  }
+
+  &__badge-dot {
+    width: 8px;
+    height: 8px;
+    background: $color-accent;
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+  }
+
+  &__title {
+    font-size: clamp(36px, 5.5vw, 68px);
+    font-weight: 800;
+    line-height: 1.1;
+    color: $color-text-white;
+    margin-bottom: $spacing-xl;
+    letter-spacing: -1.5px;
+    max-width: 900px;
+  }
+
+  &__title-accent {
+    color: $color-accent;
+    position: relative;
+  }
+
+  &__subtitle {
+    font-size: clamp(16px, 2vw, 20px);
+    color: rgba($color-text-light, 0.75);
+    line-height: 1.7;
+    max-width: 620px;
+    margin-bottom: $spacing-2xl;
+  }
+
+  &__actions {
+    display: flex;
+    gap: $spacing-md;
+    flex-wrap: wrap;
+    margin-bottom: $spacing-3xl;
+  }
+
+  &__stats {
+    display: flex;
+    align-items: center;
+    gap: $spacing-xl;
+    flex-wrap: wrap;
+    padding: $spacing-xl 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  &__stat {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  &__stat-value {
+    font-size: clamp(20px, 2.5vw, 28px);
+    font-weight: 800;
+    color: $color-text-white;
+    line-height: 1;
+  }
+
+  &__stat-label {
+    font-size: 12px;
+    color: rgba($color-text-light, 0.5);
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+  }
+
+  &__stat-divider {
+    width: 1px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.15);
+    flex-shrink: 0;
+
+    @media (max-width: $bp-sm) {
+      display: none;
+    }
+  }
+
+  &__scroll-hint {
+    position: absolute;
+    bottom: 32px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: rgba($color-text-light, 0.4);
+    font-size: 24px;
+    cursor: pointer;
+    animation: bounce 2s infinite;
+    transition: color $transition-fast;
+
+    &:hover {
+      color: $color-accent;
+    }
+  }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(1.4); }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(8px); }
+}

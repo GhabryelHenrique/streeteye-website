@@ -1,0 +1,112 @@
+@use '../../../../styles/variables' as *;
+
+.footer {
+  background: $color-bg-dark;
+  color: $color-text-light;
+
+  &__inner {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: $spacing-2xl;
+    padding: $spacing-3xl 0;
+
+    @media (max-width: $bp-lg) {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    @media (max-width: $bp-md) {
+      grid-template-columns: 1fr;
+      gap: $spacing-xl;
+    }
+  }
+
+  &__brand {
+    p {
+      font-size: 14px;
+      color: rgba($color-text-light, 0.6);
+      line-height: 1.7;
+      margin-top: $spacing-md;
+    }
+  }
+
+  &__logo {
+    font-size: 20px;
+    font-weight: 500;
+    color: $color-text-light;
+
+    strong {
+      color: $color-accent;
+      font-weight: 800;
+    }
+  }
+
+  &__links {
+    h4 {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: rgba($color-text-light, 0.5);
+      margin-bottom: $spacing-md;
+    }
+
+    ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: $spacing-sm;
+    }
+
+    a {
+      color: rgba($color-text-light, 0.75);
+      text-decoration: none;
+      font-size: 14px;
+      transition: color $transition-fast;
+
+      &:hover {
+        color: $color-text-white;
+      }
+    }
+  }
+
+  &__contact {
+    h4 {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: rgba($color-text-light, 0.5);
+      margin-bottom: $spacing-md;
+    }
+
+    a {
+      display: block;
+      color: $color-accent;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 500;
+      margin-bottom: $spacing-md;
+
+      &:hover {
+        color: $color-accent-light;
+      }
+    }
+  }
+
+  &__lgpd {
+    font-size: 12px;
+    color: rgba($color-text-light, 0.4);
+    line-height: 1.6;
+  }
+
+  &__bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding: $spacing-lg 0;
+
+    p {
+      font-size: 13px;
+      color: rgba($color-text-light, 0.4);
+      text-align: center;
+    }
+  }
+}

@@ -1,0 +1,183 @@
+@use '../../../../../styles/variables' as *;
+
+.technology {
+  background: $color-bg-white;
+
+  &__header {
+    text-align: center;
+    margin-bottom: $spacing-3xl;
+  }
+
+  &__eyebrow {
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: $color-accent;
+    margin-bottom: $spacing-md;
+  }
+
+  .section-subtitle {
+    margin: 0 auto;
+  }
+
+  &__cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: $spacing-lg;
+    margin-bottom: $spacing-3xl;
+
+    @media (max-width: $bp-lg) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (max-width: $bp-sm) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__card {
+    background: $color-bg-dark;
+    border: 1px solid $color-border-dark;
+    border-radius: $radius-lg;
+    padding: $spacing-xl;
+    transition: all $transition-normal;
+
+    &:hover {
+      border-color: $color-accent;
+      box-shadow: $shadow-glow;
+      transform: translateY(-4px);
+    }
+  }
+
+  &__card-icon {
+    font-size: 32px;
+    margin-bottom: $spacing-md;
+    line-height: 1;
+  }
+
+  &__card-badge {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: $color-accent;
+    background: rgba($color-accent, 0.1);
+    border: 1px solid rgba($color-accent, 0.2);
+    padding: 3px 8px;
+    border-radius: $radius-sm;
+    margin-bottom: $spacing-md;
+  }
+
+  &__card-title {
+    font-size: 17px;
+    font-weight: 700;
+    color: $color-text-white;
+    margin-bottom: $spacing-sm;
+  }
+
+  &__card-desc {
+    font-size: 13px;
+    color: rgba($color-text-light, 0.65);
+    line-height: 1.7;
+  }
+
+  &__detection {
+    background: $color-bg-light;
+    border: 1px solid $color-border;
+    border-radius: $radius-lg;
+    padding: $spacing-xl;
+    margin-bottom: $spacing-3xl;
+
+    h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: $color-text-dark;
+      margin-bottom: $spacing-lg;
+    }
+  }
+
+  &__detection-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: $color-text-dark;
+    margin-bottom: $spacing-lg;
+  }
+
+  &__detection-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: $spacing-md;
+
+    @media (max-width: $bp-md) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__detection-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: $spacing-md;
+    background: $color-bg-white;
+    border-radius: $radius-sm;
+    border: 1px solid $color-border;
+  }
+
+  &__detection-category {
+    font-size: 13px;
+    font-weight: 700;
+    color: $color-primary;
+  }
+
+  &__detection-examples {
+    font-size: 13px;
+    color: $color-text-muted;
+  }
+
+  &__arch {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: $spacing-lg;
+    flex-wrap: wrap;
+    padding: $spacing-xl;
+    background: $color-bg-dark;
+    border-radius: $radius-lg;
+    border: 1px solid $color-border-dark;
+  }
+
+  &__arch-step {
+    text-align: center;
+    min-width: 120px;
+
+    p {
+      font-size: 12px;
+      color: rgba($color-text-light, 0.5);
+      line-height: 1.5;
+    }
+  }
+
+  &__arch-icon {
+    font-size: 36px;
+    margin-bottom: $spacing-sm;
+  }
+
+  &__arch-label {
+    font-size: 13px;
+    font-weight: 700;
+    color: $color-text-light;
+    margin-bottom: 6px;
+    line-height: 1.4;
+  }
+
+  &__arch-arrow {
+    font-size: 24px;
+    color: $color-accent;
+    flex-shrink: 0;
+
+    @media (max-width: $bp-md) {
+      transform: rotate(90deg);
+    }
+  }
+}
