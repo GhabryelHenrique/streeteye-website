@@ -24,8 +24,14 @@
       <h3 class="technology__detection-title">O que a IA identifica automaticamente</h3>
       <div class="technology__detection-grid">
         @for (item of detectionItems; track item.category) {
-          <div class="technology__detection-item">
-            <span class="technology__detection-category">{{ item.category }}</span>
+          <div
+            class="technology__detection-item"
+            [class.technology__detection-item--roadmap]="item.phase !== 'Em operação'"
+          >
+            <span class="technology__detection-category">
+              {{ item.category }}
+              <span class="technology__detection-phase">{{ item.phase }}</span>
+            </span>
             <span class="technology__detection-examples">{{ item.examples }}</span>
           </div>
         }
@@ -36,7 +42,7 @@
       <div class="technology__arch-step">
         <div class="technology__arch-icon">📷</div>
         <div class="technology__arch-label">Edge<br />(no ônibus)</div>
-        <p>Câmera + IMU + GPS<br />IA local a 30 fps</p>
+        <p>Câmera + IMU + GPS<br />inferência local</p>
       </div>
       <div class="technology__arch-arrow">→</div>
       <div class="technology__arch-step">

@@ -10,6 +10,8 @@ interface Differentiator {
 interface DetectionItem {
   category: string;
   examples: string;
+  /** Fase do roadmap de detecção definido no documento técnico. */
+  phase: 'Em operação' | 'Fase 2' | 'Fase 3';
 }
 
 @Component({
@@ -50,10 +52,33 @@ export class TechnologyComponent {
     },
   ];
 
+  /**
+   * O modelo em operação tem duas classes: buraco e dano de pavimento (trincas).
+   * As demais categorias são o roadmap de detecção do documento técnico e só
+   * entram quando houver base anotada para elas — hoje não há fonte pública que
+   * anote sinalização, e misturar diluiria as duas classes que a prefeitura
+   * realmente usa para abrir ordem de serviço.
+   */
   readonly detectionItems: DetectionItem[] = [
-    { category: 'Pavimento', examples: 'Buracos, trincas, ondulações, afundamentos' },
-    { category: 'Sinalização vertical', examples: 'Placas apagadas, tombadas, obstruídas por vegetação' },
-    { category: 'Sinalização horizontal', examples: 'Faixas de pedestres e marcações desgastadas' },
-    { category: 'Elementos de tráfego', examples: 'Semáforos aparentemente inoperantes, obstáculos na pista' },
+    {
+      category: 'Pavimento',
+      examples: 'Buracos e trincas (longitudinais, transversais e couro de jacaré)',
+      phase: 'Em operação',
+    },
+    {
+      category: 'Sinalização horizontal',
+      examples: 'Faixas de pedestres e marcações desgastadas',
+      phase: 'Fase 2',
+    },
+    {
+      category: 'Sinalização vertical',
+      examples: 'Placas apagadas, tombadas, obstruídas por vegetação',
+      phase: 'Fase 2',
+    },
+    {
+      category: 'Elementos de tráfego',
+      examples: 'Semáforos inoperantes, obstáculos e bocas de lobo obstruídas',
+      phase: 'Fase 3',
+    },
   ];
 }

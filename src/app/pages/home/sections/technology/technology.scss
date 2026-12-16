@@ -122,12 +122,35 @@
     background: $color-bg-white;
     border-radius: $radius-sm;
     border: 1px solid $color-border;
+
+    // Categorias de roadmap ficam visivelmente recuadas em relação ao que já
+    // está em operação — a prefeitura precisa distinguir as duas coisas.
+    &--roadmap {
+      background: transparent;
+      border-style: dashed;
+    }
   }
 
   &__detection-category {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
     font-size: 13px;
     font-weight: 700;
     color: $color-primary;
+  }
+
+  &__detection-phase {
+    padding: 1px 7px;
+    border: 1px solid currentColor;
+    border-radius: $radius-full;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+    opacity: 0.7;
+    white-space: nowrap;
   }
 
   &__detection-examples {

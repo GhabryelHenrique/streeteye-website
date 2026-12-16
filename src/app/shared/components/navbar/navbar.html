@@ -3,7 +3,19 @@
 
     <!-- Logo -->
     <a class="navbar__logo" routerLink="/">
-      <img src="/logo.png" alt="StreetEye AI" class="navbar__logo-img" />
+      <!-- width/height explícitos reservam o espaço antes do download e evitam
+           deslocamento de layout (CLS) na primeira pintura. -->
+      <picture>
+        <source srcset="/logo.webp" type="image/webp" />
+        <img
+          src="/logo.png"
+          alt="StreetEye AI"
+          class="navbar__logo-img"
+          width="321"
+          height="96"
+          fetchpriority="high"
+        />
+      </picture>
     </a>
 
     <!-- Desktop + mobile overlay links -->
@@ -13,9 +25,14 @@
       <li class="navbar__item navbar__item--has-drop"
           (mouseenter)="openDropdown()"
           (mouseleave)="closeDropdown()">
-        <a class="navbar__drop-toggle" (click)="dropdownOpen.update(v => !v)">
-          Solução <span class="navbar__chevron" [class.navbar__chevron--open]="dropdownOpen()">&#8964;</span>
-        </a>
+        <button
+          type="button"
+          class="navbar__drop-toggle"
+          (click)="dropdownOpen.update(v => !v)"
+          [attr.aria-expanded]="dropdownOpen()"
+        >
+          Solução <span class="navbar__chevron" [class.navbar__chevron--open]="dropdownOpen()" aria-hidden="true">&#8964;</span>
+        </button>
         <div class="navbar__dropdown" [class.navbar__dropdown--open]="dropdownOpen()">
           <a routerLink="/software" class="navbar__drop-item" (click)="closeMenu()">
             <span class="navbar__drop-icon">⚡</span>
@@ -42,16 +59,24 @@
         <a routerLink="/hardware" (click)="closeMenu()">Hardware</a>
       </li>
 
-      <li class="navbar__item"><a (click)="goTo('tecnologia')">Tecnologia</a></li>
-      <li class="navbar__item"><a (click)="goTo('mapa')">Mapa</a></li>
-      <li class="navbar__item"><a (click)="goTo('piloto')">Piloto</a></li>
+      <!-- <button>, não <a>: sem href um link não recebe foco por teclado nem
+           é anunciado como acionável. -->
+      <li class="navbar__item"><button type="button" (click)="goTo('tecnologia')">Tecnologia</button></li>
+      <li class="navbar__item"><button type="button" (click)="goTo('mapa')">Mapa</button></li>
+      <li class="navbar__item"><button type="button" (click)="goTo('piloto')">Piloto</button></li>
       <li class="navbar__item">
-        <a class="btn btn--primary navbar__cta" (click)="goTo('contato')">Fale Conosco</a>
+        <button type="button" class="btn btn--primary navbar__cta" (click)="goTo('contato')">Fale Conosco</button>
       </li>
     </ul>
 
-    <button class="navbar__burger" (click)="toggleMenu()" [attr.aria-expanded]="menuOpen()">
-      <span [class.open]="menuOpen()"></span>
+    <button
+      type="button"
+      class="navbar__burger"
+      (click)="toggleMenu()"
+      [attr.aria-expanded]="menuOpen()"
+      [attr.aria-label]="menuOpen() ? 'Fechar menu' : 'Abrir menu'"
+    >
+      <span [class.open]="menuOpen()" aria-hidden="true"></span>
     </button>
   </div>
 </nav>

@@ -24,13 +24,9 @@
   "packageManager": "npm@11.6.2",
   "dependencies": {
     "@angular/animations": "^22.0.0",
-    "@angular/cdk": "^22.0.0",
     "@angular/common": "^22.0.0",
     "@angular/compiler": "^22.0.0",
     "@angular/core": "^22.0.0",
-    "@angular/forms": "^22.0.0",
-    "@angular/google-maps": "^22.0.0",
-    "@angular/material": "^22.0.0",
     "@angular/platform-browser": "^22.0.0",
     "@angular/router": "^22.0.0",
     "@types/leaflet": "^1.9.21",

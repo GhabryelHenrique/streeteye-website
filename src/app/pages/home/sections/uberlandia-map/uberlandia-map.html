@@ -4,8 +4,12 @@
       <p class="umap__eyebrow">Mapa de Uberlândia</p>
       <h2 class="section-title">Rotas de ônibus de <span class="accent">Uberlândia</span></h2>
       <p class="section-subtitle">
-        131 linhas reais do transporte público via SETTRAN — corredores onde StreetEye monitoraria
+        131 linhas do transporte público municipal — corredores onde StreetEye monitoraria
         o estado das vias diariamente. Clique em uma linha para navegar.
+      </p>
+      <p class="umap__source">
+        Traçados obtidos do serviço de roteirização do transporte público de Uberlândia.
+        Dados de referência para ilustração da cobertura; não constituem base oficial da SETTRAN.
       </p>
     </div>
   </div>
@@ -51,23 +55,33 @@
 
     <div class="umap__routes">
       @for (route of routes(); track route.id) {
-        <button
-          type="button"
+        <!-- Dois controles independentes lado a lado. Já foram <button> dentro de
+             <button>, que é HTML inválido: o navegador fecha o externo antes do
+             interno e o alvo do clique fica imprevisível. -->
+        <div
           class="umap__route-chip"
           [class.umap__route-chip--hidden]="!route.visible"
           [style.--rc]="route.color"
-          (click)="flyToRoute(route)"
-          [title]="route.name"
         >
-          <span class="umap__route-swatch"></span>
-          <span class="umap__route-ref">{{ route.ref }}</span>
+          <button
+            type="button"
+            class="umap__route-go"
+            (click)="flyToRoute(route)"
+            [title]="route.name"
+            [attr.aria-label]="'Centralizar o mapa na linha ' + route.ref"
+          >
+            <span class="umap__route-swatch" aria-hidden="true"></span>
+            <span class="umap__route-ref">{{ route.ref }}</span>
+          </button>
           <button
             type="button"
             class="umap__route-eye"
             [title]="route.visible ? 'Ocultar' : 'Mostrar'"
-            (click)="$event.stopPropagation(); toggleRoute(route)"
+            [attr.aria-pressed]="route.visible"
+            [attr.aria-label]="(route.visible ? 'Ocultar' : 'Mostrar') + ' a linha ' + route.ref"
+            (click)="toggleRoute(route)"
           >{{ route.visible ? '👁' : '🚫' }}</button>
-        </button>
+        </div>
       }
     </div>
   </div>
