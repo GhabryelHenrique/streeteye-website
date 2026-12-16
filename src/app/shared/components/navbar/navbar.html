@@ -35,14 +35,14 @@
         </button>
         <div class="navbar__dropdown" [class.navbar__dropdown--open]="dropdownOpen()">
           <a routerLink="/software" class="navbar__drop-item" (click)="closeMenu()">
-            <span class="navbar__drop-icon">⚡</span>
+            <span class="navbar__drop-icon"><app-icon name="cpu" /></span>
             <span class="navbar__drop-text">
               <strong>Software</strong>
               <small>Edge AI e pipeline de dados</small>
             </span>
           </a>
           <a routerLink="/hardware" class="navbar__drop-item" (click)="closeMenu()">
-            <span class="navbar__drop-icon">🔧</span>
+            <span class="navbar__drop-icon"><app-icon name="wrench" /></span>
             <span class="navbar__drop-text">
               <strong>Hardware</strong>
               <small>Dispositivo embarcado IoT</small>

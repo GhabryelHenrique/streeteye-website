@@ -12,7 +12,7 @@
     <div class="problem__cards">
       @for (p of problems; track p.title) {
         <div class="problem__card">
-          <div class="problem__card-icon">{{ p.icon }}</div>
+          <div class="problem__card-icon"><app-icon [name]="p.icon" /></div>
           <div class="problem__card-stat">
             <span class="problem__card-stat-value">{{ p.stat }}</span>
             <span class="problem__card-stat-label">{{ p.statLabel }}</span>

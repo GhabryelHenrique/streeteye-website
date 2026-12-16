@@ -3,61 +3,78 @@
   <div class="hero__glow"></div>
 
   <div class="container hero__content">
-    <div class="hero__badge">
-      <span class="hero__badge-dot"></span>
-      Edge AI · LGPD Nativo · Data as a Service
-    </div>
-
-    <h1 class="hero__title">
-      Seus ônibus já percorrem<br />
-      a cidade. Deixe-os <span class="hero__title-accent">mapear cada buraco</span> dela.
-    </h1>
-
-    <p class="hero__subtitle">
-      StreetEye AI transforma a frota pública em uma rede viva de sensores que monitora o estado
-      das vias — todo dia, sem equipe de vistoria, sem vídeos na nuvem.
-    </p>
-
-    <div class="hero__actions">
-      <button class="btn btn--primary" (click)="scrollTo('piloto')">
-        <span>&#127919;</span> Proposta de Piloto
-      </button>
-      <button class="btn btn--secondary" (click)="scrollTo('solucao')">
-        Como Funciona <span>&#8595;</span>
-      </button>
-    </div>
-
-    <div class="hero__stats">
-      <div class="hero__stat">
-        <span class="hero__stat-value">~14 meses</span>
-        <span class="hero__stat-label">Payback</span>
+    <div class="hero__main">
+      <div class="hero__badge">
+        <span class="hero__badge-dot"></span>
+        Edge AI · LGPD nativo · Dado como serviço
       </div>
-      <div class="hero__stat-divider"></div>
-      <div class="hero__stat">
-        <span class="hero__stat-value">85%</span>
-        <span class="hero__stat-label">ROI 1º ano</span>
-      </div>
-      <div class="hero__stat-divider"></div>
-      <div class="hero__stat">
-        <span class="hero__stat-value">R$ 614k</span>
-        <span class="hero__stat-label">Retorno líquido/ano</span>
-      </div>
-      <div class="hero__stat-divider"></div>
-      <div class="hero__stat">
-        <span class="hero__stat-value">0 vídeos</span>
-        <span class="hero__stat-label">na nuvem</span>
+
+      <h1 class="hero__title">
+        Seus ônibus já percorrem a cidade. Deixe-os
+        <span class="hero__title-accent">mapear cada buraco</span> dela.
+      </h1>
+
+      <p class="hero__subtitle">
+        A StreetEye transforma a frota pública em sensores que mapeiam o pavimento
+        <strong>toda semana</strong>, abrem ordens de serviço e <strong>conferem se cada reparo
+        foi feito</strong> — sem equipe de vistoria e sem vídeos na nuvem.
+      </p>
+
+      <div class="hero__actions">
+        <button class="btn btn--primary" (click)="scrollTo('piloto')">Proposta de piloto</button>
+        <button class="btn btn--secondary" (click)="scrollTo('solucao')">
+          Como funciona <app-icon name="route" />
+        </button>
       </div>
     </div>
 
-    <!-- A seção Financeiro já qualifica estes números; repeti-los aqui sem a
-         mesma ressalva era a única parte do site que os apresentava como fato. -->
+    <!-- Mostra o produto em vez de descrevê-lo: é isto que a secretaria recebe. -->
+    <aside class="hero__panel" aria-label="Exemplo do painel de condição da malha">
+      <div class="hero__panel-head">
+        <span class="hero__panel-title">Condição da malha · semana 50</span>
+        <span class="hero__panel-tag">exemplo ilustrativo</span>
+      </div>
+      <svg class="hero__road" viewBox="0 0 320 64" role="presentation">
+        <path class="hero__road-base" d="M8 44 C 80 8, 150 60, 220 26 S 300 18, 312 30" />
+        <path class="hero__road-seg hero__road-seg--good" d="M8 44 C 40 28, 64 22, 92 24" />
+        <path class="hero__road-seg hero__road-seg--bad" d="M92 24 C 120 28, 140 44, 168 40" />
+        <path class="hero__road-seg hero__road-seg--fair" d="M168 40 C 196 36, 210 28, 236 24" />
+        <path class="hero__road-seg hero__road-seg--good" d="M236 24 C 268 20, 296 22, 312 30" />
+        <circle class="hero__road-pin" cx="132" cy="36" r="5" />
+      </svg>
+      <ul class="hero__segments">
+        @for (s of segments; track s.street) {
+          <li class="hero__segment">
+            <span class="hero__score" [attr.data-score]="s.score">{{ s.score }}</span>
+            <span class="hero__segment-text">
+              <strong>{{ s.street }}</strong>
+              <small>{{ s.detail }}</small>
+            </span>
+            <span class="hero__status" [class.hero__status--ok]="s.ok">
+              @if (s.ok) {
+                <app-icon name="badge-check" />
+              }
+              {{ s.status }}
+            </span>
+          </li>
+        }
+      </ul>
+    </aside>
+
+    <dl class="hero__stats">
+      @for (stat of stats; track stat.label) {
+        <div class="hero__stat">
+          <dt class="hero__stat-label">{{ stat.label }}</dt>
+          <dd class="hero__stat-value">{{ stat.value }}</dd>
+        </div>
+      }
+    </dl>
     <p class="hero__stats-note">
-      Payback, ROI e retorno são estimativas para uma frota de ~400 ônibus, a confirmar
-      com dados reais do município na prova de conceito.
+      Malha e cobertura calculadas sobre os traçados das 131 linhas de ônibus de Uberlândia.
     </p>
   </div>
 
-  <div class="hero__scroll-hint" (click)="scrollTo('problema')">
-    <span>&#8595;</span>
-  </div>
+  <button class="hero__scroll-hint" type="button" (click)="scrollTo('problema')" aria-label="Ir para o problema">
+    <span aria-hidden="true">&#8595;</span>
+  </button>
 </section>

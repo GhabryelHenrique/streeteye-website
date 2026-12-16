@@ -95,7 +95,9 @@
 
   &__highlight {
     display: grid;
-    grid-template-columns: 1fr auto;
+    // Duas colunas de verdade: com `1fr auto`, o parágrafo do cartão da direita
+    // esticava a coluna `auto` e espremia a lista à esquerda a 2–3 palavras.
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
     gap: $spacing-2xl;
     align-items: start;
     background: rgba(255, 255, 255, 0.03);
@@ -156,7 +158,8 @@
   }
 
   &__cta-icon {
-    font-size: 40px;
+    font-size: 36px;
+    color: $color-accent;
     margin-bottom: $spacing-md;
   }
 }

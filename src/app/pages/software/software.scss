@@ -117,6 +117,8 @@
 }
 
 .sw-pipeline__icon {
+  color: $color-accent;
+  font-size: 30px;
   width: 72px;
   height: 72px;
   background: linear-gradient(135deg, $color-primary 0%, $color-primary-dark 100%);
@@ -171,7 +173,8 @@
   }
 
   &__icon {
-    font-size: 32px;
+    font-size: 28px;
+    color: $color-accent;
     margin-bottom: $spacing-md;
   }
 
@@ -311,7 +314,7 @@
   color: $color-text-dark;
   font-weight: 500;
 
-  &__icon { font-size: 22px; flex-shrink: 0; }
+  &__icon { font-size: 20px; flex-shrink: 0; color: $color-accent; }
 }
 
 // -------------------------------------------------------------------------

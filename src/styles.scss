@@ -117,6 +117,16 @@ body {
 // Leaflet global overrides (DOM criado fora do Angular shadow — precisa ser global)
 // ---------------------------------------------------------------------------
 
+// Mapa escuro a partir dos tiles claros do OpenStreetMap: só a camada de tiles
+// é invertida — rotas (canvas) e marcadores mantêm as cores originais.
+.umap__leaflet-container.leaflet-container {
+  background: #0b1220;
+}
+
+.umap__leaflet-container .leaflet-tile-pane {
+  filter: invert(1) hue-rotate(180deg) brightness(0.85) contrast(0.9) saturate(0.5);
+}
+
 .umap__leaflet-popup {
   .leaflet-popup-content-wrapper {
     background: #0a1628;
@@ -147,7 +157,7 @@ body {
     margin: 0;
     line-height: 1.4;
   }
-  &__icon { font-size: 20px; margin-bottom: 4px; }
+  &__icon { font-size: 20px; margin-bottom: 4px; color: #f59e0b; }
 }
 
 .umap__terminal-pin {
@@ -167,6 +177,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  color: #f59e0b;
   font-size: 16px;
   box-shadow: 0 0 10px rgba(245, 158, 11, 0.5), 0 2px 8px rgba(0, 0, 0, 0.6);
 }

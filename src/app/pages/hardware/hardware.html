@@ -16,7 +16,7 @@
         sem obras, sem parada da frota.
       </p>
       <div class="hw-hero__ctas">
-        <a class="btn btn--primary" routerLink="/" fragment="contato">Solicitar comodato</a>
+        <a class="btn btn--primary" routerLink="/" fragment="contato">Falar sobre o piloto</a>
         <a class="btn btn--outline-light" routerLink="/software">Ver Software →</a>
       </div>
     </div>
@@ -31,22 +31,22 @@
 
       <div class="hw-trio">
         <div class="hw-trio__item">
-          <div class="hw-trio__icon">👁️</div>
+          <div class="hw-trio__icon"><app-icon name="eye" /></div>
           <h3>Ver</h3>
           <p>
-            Câmera de 2 MP com obturador global captura a via em 30 fps <app-meta-badge />
-            com baixa distorção, mesmo em alta velocidade.
+            Câmera Full HD de foco fixo acompanha a via. Um quadro a cada ~4 m percorridos
+            segue para a IA — e nenhum com o ônibus parado no ponto.
           </p>
         </div>
         <div class="hw-trio__item">
-          <div class="hw-trio__icon">🧠</div>
+          <div class="hw-trio__icon"><app-icon name="cpu" /></div>
           <h3>Pensar</h3>
-          <p>Processador Edge com NPU executa o modelo de IA localmente. Nenhuma frame é transmitida — apenas eventos comprimidos.</p>
+          <p>Um Raspberry Pi 5 executa o modelo de IA no próprio ônibus, com acelerador Hailo-8L se o benchmark exigir. Nenhum quadro é transmitido — só eventos de ~1 KB.</p>
         </div>
         <div class="hw-trio__item">
-          <div class="hw-trio__icon">📡</div>
+          <div class="hw-trio__icon"><app-icon name="radio" /></div>
           <h3>Reportar</h3>
-          <p>Modem 4G LTE integrado envia pacotes de ~1 KB via MQTT/TLS. Buffer local garante entrega mesmo sem sinal.</p>
+          <p>Modem 4G envia os eventos em lote por HTTPS. O buffer local guarda tudo em túnel ou área sem sinal e reenvia depois.</p>
         </div>
       </div>
     </div>
@@ -60,47 +60,48 @@
       <p class="section-subtitle">
         Especificação-alvo da unidade em desenvolvimento, definida a partir das plataformas
         de referência avaliadas no projeto. Os valores de desempenho marcados como
-        <strong>meta</strong> serão medidos e publicados ao final do piloto de 90 dias.
+        <strong>meta</strong> serão medidos e publicados ao final do piloto.
       </p>
 
       <div class="hw-specs-grid">
         <div class="hw-specs-col">
           <h3>Visão</h3>
           <table class="hw-specs-table">
-            <tr><td>Sensor</td><td>1/2.8" CMOS global shutter</td></tr>
+            <tr><td>Sensor</td><td>CMOS Full HD, alta faixa dinâmica</td></tr>
             <tr><td>Resolução</td><td>1920 × 1080 px (Full HD)</td></tr>
-            <tr><td>Frame rate</td><td>30 fps <app-meta-badge /></td></tr>
-            <tr><td>Campo de visão</td><td>120° horizontal</td></tr>
-            <tr><td>Lente</td><td>Foco fixo, anti-reflexo IR</td></tr>
+            <tr><td>Amostragem</td><td>1 quadro a cada ~4 m (≥ 4 qps) <app-meta-badge /></td></tr>
+            <tr><td>Campo de visão</td><td>120° horizontal (grande-angular)</td></tr>
+            <tr><td>Lente</td><td>Foco fixo (resiste à vibração)</td></tr>
           </table>
 
           <h3>Processamento</h3>
           <table class="hw-specs-table">
-            <tr><td>SoC</td><td>Cortex-A55 quad-core + NPU 2 TOPS</td></tr>
-            <tr><td>RAM</td><td>2 GB LPDDR4</td></tr>
-            <tr><td>Armazenamento</td><td>16 GB eMMC (buffer local)</td></tr>
-            <tr><td>OS</td><td>Linux embarcado (Yocto)</td></tr>
-            <tr><td>Latência de inferência</td><td>&lt; 80 ms por frame <app-meta-badge /></td></tr>
+            <tr><td>Computador</td><td>Raspberry Pi 5 (Cortex-A76 quad-core)</td></tr>
+            <tr><td>Acelerador de IA</td><td>Hailo-8L, 13 TOPS (opcional)</td></tr>
+            <tr><td>RAM</td><td>4–8 GB LPDDR4X</td></tr>
+            <tr><td>Armazenamento</td><td>SSD/microSD com fila local de eventos</td></tr>
+            <tr><td>Sistema</td><td>Raspberry Pi OS Lite (Debian 12), somente leitura</td></tr>
+            <tr><td>Inferência</td><td>≥ 4 quadros por segundo <app-meta-badge /></td></tr>
           </table>
         </div>
 
         <div class="hw-specs-col">
           <h3>Conectividade</h3>
           <table class="hw-specs-table">
-            <tr><td>Celular</td><td>4G LTE Cat-4 (nano-SIM)</td></tr>
-            <tr><td>Wi-Fi</td><td>802.11 b/g/n (2,4 GHz)</td></tr>
-            <tr><td>GPS/GNSS</td><td>GPS + GLONASS, CEP 2,5 m <app-meta-badge /></td></tr>
-            <tr><td>Protocolo</td><td>MQTT over TLS 1.3</td></tr>
+            <tr><td>Celular</td><td>4G LTE (nano-SIM M2M)</td></tr>
+            <tr><td>Wi-Fi</td><td>802.11ac (sincronização na garagem)</td></tr>
+            <tr><td>GPS/GNSS</td><td>Precisão ≤ 2,5 m <app-meta-badge /></td></tr>
+            <tr><td>Protocolo</td><td>HTTPS (TLS 1.3), envio em lote</td></tr>
           </table>
 
           <h3>Mecânica & elétrica</h3>
           <table class="hw-specs-table">
             <tr><td>Alimentação</td><td>12–24 V DC (padrão veicular)</td></tr>
-            <tr><td>Consumo</td><td>&lt; 8 W em operação</td></tr>
-            <tr><td>Temperatura</td><td>−10 °C a +65 °C</td></tr>
+            <tr><td>Consumo</td><td>&lt; 12 W em operação <app-meta-badge /></td></tr>
+            <tr><td>Temperatura</td><td>−10 °C a +65 °C <app-meta-badge /></td></tr>
             <tr><td>Proteção</td><td>IP54 (poeira e respingos) <app-meta-badge /></td></tr>
-            <tr><td>Dimensões</td><td>120 × 80 × 45 mm</td></tr>
-            <tr><td>Peso</td><td>310 g</td></tr>
+            <tr><td>Dimensões</td><td>120 × 80 × 45 mm <app-meta-badge /></td></tr>
+            <tr><td>Peso</td><td>310 g <app-meta-badge /></td></tr>
             <tr><td>Fixação</td><td>Suporte de painel, sem furação</td></tr>
           </table>
         </div>
@@ -159,12 +160,12 @@
 
       <div class="hw-durability-grid">
         <div class="hw-durability-item">
-          <div class="hw-durability-item__icon">🌡️</div>
+          <div class="hw-durability-item__icon"><app-icon name="thermometer" /></div>
           <h3>Calor extremo</h3>
-          <p>Opera até +65 °C — painel de ônibus em dia de sol pode ultrapassar 60 °C.</p>
+          <p>Opera até +65 °C <app-meta-badge /> — painel de ônibus em dia de sol pode ultrapassar 60 °C. Acima de 80 °C no processador, o dispositivo reduz o ritmo sozinho.</p>
         </div>
         <div class="hw-durability-item">
-          <div class="hw-durability-item__icon">💧</div>
+          <div class="hw-durability-item__icon"><app-icon name="droplets" /></div>
           <h3>Umidade e poeira</h3>
           <p>
             Proteção IP54 <app-meta-badge /> para respingos d'água e poeira de vias de
@@ -172,7 +173,7 @@
           </p>
         </div>
         <div class="hw-durability-item">
-          <div class="hw-durability-item__icon">🛣️</div>
+          <div class="hw-durability-item__icon"><app-icon name="route" /></div>
           <h3>Vibração e impacto</h3>
           <p>
             Projetado segundo os perfis de vibração veicular da MIL-STD-810H
@@ -181,7 +182,7 @@
           </p>
         </div>
         <div class="hw-durability-item">
-          <div class="hw-durability-item__icon">⚡</div>
+          <div class="hw-durability-item__icon"><app-icon name="zap" /></div>
           <h3>Picos de tensão</h3>
           <p>
             Circuito de proteção contra transientes de 40 V <app-meta-badge /> — comuns em
@@ -198,25 +199,25 @@
       <p class="hw-eyebrow">Modelo de fornecimento</p>
       <h2 class="section-title">Hardware como serviço</h2>
       <p class="section-subtitle">
-        Sem CAPEX para a prefeitura. O dispositivo é fornecido em comodato durante o piloto de 90 dias.
-        Manutenção, reposição e atualizações de firmware são responsabilidade da StreetEye AI.
+        Sem compra de equipamento pela prefeitura: o município paga por km de malha monitorada.
+        Hardware, manutenção, reposição e atualizações são responsabilidade da StreetEye AI.
       </p>
 
       <div class="hw-supply-cards">
         <div class="hw-supply-card">
-          <div class="hw-supply-card__phase">Piloto 90 dias</div>
+          <div class="hw-supply-card__phase">Teste via CPSI</div>
           <ul>
-            <li>Dispositivos em comodato (sem custo de hardware)</li>
+            <li>Dispositivos incluídos no teste</li>
             <li>SIM card com dados incluído</li>
             <li>Instalação e treinamento da equipe</li>
             <li>Suporte técnico remoto 24/5</li>
-            <li>Relatórios de anomalias semanais</li>
+            <li>Mapa de condição atualizado toda semana</li>
           </ul>
         </div>
         <div class="hw-supply-card hw-supply-card--highlight">
           <div class="hw-supply-card__phase">Contrato anual</div>
           <ul>
-            <li>Assinatura mensal por dispositivo ativo</li>
+            <li>Cobrança por km de malha monitorada</li>
             <li>Hardware substituído em caso de falha (&lt; 48 h)</li>
             <li>Atualizações de modelo de IA sem custo adicional</li>
             <li>Dashboard e API REST incluídos</li>
@@ -232,8 +233,8 @@
   <!-- CTA -->
   <section class="hw-cta-section">
     <div class="container hw-cta-section__inner">
-      <h2>Instale nos primeiros ônibus ainda este mês</h2>
-      <p>Entre em contato e planejamos o piloto juntos — sem burocracia, sem obra.</p>
+      <h2>Comece pelos corredores da sua cidade</h2>
+      <p>Planejamos o teste juntos — sem obra, com contratação pelo Marco Legal das Startups.</p>
       <div class="hw-cta-section__btns">
         <a class="btn btn--accent" routerLink="/" fragment="contato">Fale Conosco</a>
         <a class="btn btn--outline-light" routerLink="/software">Conhecer o Software →</a>

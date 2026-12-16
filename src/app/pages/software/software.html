@@ -37,16 +37,16 @@
 
       <div class="sw-pipeline">
         <div class="sw-pipeline__step">
-          <div class="sw-pipeline__icon">📷</div>
+          <div class="sw-pipeline__icon"><app-icon name="camera" /></div>
           <div class="sw-pipeline__connector"></div>
           <div class="sw-pipeline__body">
             <h3>1. Captura</h3>
-            <p>Câmera embarcada no ônibus registra continuamente a superfície da via durante o trajeto regular.</p>
+            <p>A câmera acompanha a via durante o trajeto regular. Um quadro a cada ~4 m percorridos segue para a análise; com o ônibus parado, nada é processado.</p>
           </div>
         </div>
 
         <div class="sw-pipeline__step">
-          <div class="sw-pipeline__icon">🧠</div>
+          <div class="sw-pipeline__icon"><app-icon name="brain" /></div>
           <div class="sw-pipeline__connector"></div>
           <div class="sw-pipeline__body">
             <h3>2. Inferência Edge</h3>
@@ -60,7 +60,7 @@
         </div>
 
         <div class="sw-pipeline__step">
-          <div class="sw-pipeline__icon">📦</div>
+          <div class="sw-pipeline__icon"><app-icon name="package" /></div>
           <div class="sw-pipeline__connector"></div>
           <div class="sw-pipeline__body">
             <h3>3. Evento comprimido</h3>
@@ -73,12 +73,12 @@
         </div>
 
         <div class="sw-pipeline__step">
-          <div class="sw-pipeline__icon">🏛️</div>
+          <div class="sw-pipeline__icon"><app-icon name="landmark" /></div>
           <div class="sw-pipeline__body">
             <h3>4. Ordem de serviço automática</h3>
             <p>
-              O backend agrega eventos por trecho e emite OS para a secretaria de infraestrutura
-              via API REST, priorizando por severidade e frequência.
+              O backend junta as passagens por trecho, dá a nota de condição, emite a O.S. via API REST
+              priorizada por gravidade e fluxo — e confere o reparo nas passagens seguintes.
             </p>
           </div>
         </div>
@@ -94,18 +94,18 @@
 
       <div class="sw-tech-grid">
         <div class="sw-tech-card">
-          <div class="sw-tech-card__icon">⚡</div>
+          <div class="sw-tech-card__icon"><app-icon name="zap" /></div>
           <h3>Inferência em tempo real</h3>
           <ul>
             <li>ONNX Runtime com quantização INT8 <app-meta-badge /></li>
-            <li>Aceleração via GPU/NPU embarcada <app-meta-badge /></li>
-            <li>Latência &lt; 80 ms por frame <app-meta-badge /></li>
+            <li>Aceleração Hailo-8L opcional (13 TOPS) <app-meta-badge /></li>
+            <li>≥ 4 quadros por segundo no Raspberry Pi 5 <app-meta-badge /></li>
             <li>Treinado em bases públicas de vias, incluindo rodovias brasileiras do DNIT</li>
           </ul>
         </div>
 
         <div class="sw-tech-card">
-          <div class="sw-tech-card__icon">🛰️</div>
+          <div class="sw-tech-card__icon"><app-icon name="satellite" /></div>
           <h3>Localização & telemetria</h3>
           <ul>
             <li>GPS GNSS com precisão de 2,5 m CEP <app-meta-badge /></li>
@@ -116,18 +116,18 @@
         </div>
 
         <div class="sw-tech-card">
-          <div class="sw-tech-card__icon">🔗</div>
+          <div class="sw-tech-card__icon"><app-icon name="link" /></div>
           <h3>Transmissão & backend</h3>
           <ul>
-            <li>MQTT over TLS para eventos em campo</li>
+            <li>HTTPS em lote, com reenvio idempotente</li>
             <li>Buffer local com reenvio automático</li>
             <li>API REST (OpenAPI 3.0) para integração</li>
-            <li>Dashboard web com mapa de calor em tempo real</li>
+            <li>Painel com nota de condição por trecho</li>
           </ul>
         </div>
 
         <div class="sw-tech-card">
-          <div class="sw-tech-card__icon">🔒</div>
+          <div class="sw-tech-card__icon"><app-icon name="lock" /></div>
           <h3>Segurança & LGPD</h3>
           <ul>
             <li>Nenhuma imagem deixa o dispositivo</li>
@@ -184,27 +184,27 @@
 
       <div class="sw-integrations sw-integrations--last">
         <div class="sw-integration-item">
-          <span class="sw-integration-item__icon">🏛️</span>
+          <span class="sw-integration-item__icon"><app-icon name="landmark" /></span>
           <span>Sistemas de OS da prefeitura</span>
         </div>
         <div class="sw-integration-item">
-          <span class="sw-integration-item__icon">🗺️</span>
+          <span class="sw-integration-item__icon"><app-icon name="map" /></span>
           <span>GIS municipal (ArcGIS, QGIS)</span>
         </div>
         <div class="sw-integration-item">
-          <span class="sw-integration-item__icon">🚌</span>
+          <span class="sw-integration-item__icon"><app-icon name="bus" /></span>
           <span>ERP de frotas (SAP, TOTVS)</span>
         </div>
         <div class="sw-integration-item">
-          <span class="sw-integration-item__icon">📊</span>
+          <span class="sw-integration-item__icon"><app-icon name="chart" /></span>
           <span>BI e dashboards (Power BI, Metabase)</span>
         </div>
         <div class="sw-integration-item">
-          <span class="sw-integration-item__icon">📱</span>
+          <span class="sw-integration-item__icon"><app-icon name="smartphone" /></span>
           <span>App móvel para agentes de campo</span>
         </div>
         <div class="sw-integration-item">
-          <span class="sw-integration-item__icon">🔔</span>
+          <span class="sw-integration-item__icon"><app-icon name="bell" /></span>
           <span>Alertas por e-mail, SMS e webhook</span>
         </div>
       </div>
@@ -217,7 +217,7 @@
   <section class="sw-cta-section">
     <div class="container sw-cta-section__inner">
       <h2>Pronto para ver a solução em ação?</h2>
-      <p>Agende uma demonstração com nossa equipe e conheça o piloto de 90 dias.</p>
+      <p>Agende uma demonstração e conheça a proposta de piloto via CPSI.</p>
       <div class="sw-cta-section__btns">
         <a class="btn btn--accent" routerLink="/" fragment="contato">Fale Conosco</a>
         <a class="btn btn--outline-light" routerLink="/hardware">Conhecer o Hardware →</a>

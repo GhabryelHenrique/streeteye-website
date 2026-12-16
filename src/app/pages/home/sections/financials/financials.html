@@ -1,40 +1,49 @@
-<section class="financials section" id="financeiro">
+<section class="financials section" id="valor">
   <div class="container">
     <div class="financials__header">
-      <p class="financials__eyebrow">Impacto Financeiro</p>
-      <h2 class="section-title">Números de uma cidade<br />com <span class="accent">~400 ônibus</span></h2>
-      <p class="section-subtitle" style="color: rgba(226,232,240,0.7)">
-        Estimativa para cidade de médio-grande porte. Valores a confirmar em prova de conceito com dados reais do município.
+      <p class="financials__eyebrow">Valor para o município</p>
+      <h2 class="section-title financials__title">
+        O que um levantamento anual<br /><span class="accent">não consegue entregar</span>
+      </h2>
+      <p class="section-subtitle financials__subtitle">
+        A mesma frota que já circula passa nas mesmas vias toda semana. É essa frequência que permite
+        detectar o defeito quando ele surge e conferir cada reparo.
       </p>
     </div>
 
-    <div class="financials__stats" [class.financials__stats--animated]="animated">
-      @for (stat of stats; track stat.label) {
-        <div class="financials__stat">
-          <div class="financials__stat-icon">{{ stat.icon }}</div>
-          <div class="financials__stat-value">{{ stat.value }}</div>
-          <div class="financials__stat-label">{{ stat.label }}</div>
-          <div class="financials__stat-desc">{{ stat.description }}</div>
+    <div class="financials__chart" [class.financials__chart--animated]="animated">
+      <h3 class="financials__chart-title">Atualizações da malha por ano</h3>
+      @for (bar of bars; track bar.label) {
+        <div class="financials__bar" [class.financials__bar--highlight]="bar.highlight">
+          <div class="financials__bar-label">
+            <strong>{{ bar.label }}</strong>
+            <small>{{ bar.detail }}</small>
+          </div>
+          <div class="financials__bar-track">
+            <div class="financials__bar-fill" [style.width]="animated ? width(bar) : '0%'"></div>
+          </div>
+          <span class="financials__bar-value">{{ bar.shown }}</span>
         </div>
       }
     </div>
 
-    <div class="financials__table">
-      <h3>Composição dos resultados</h3>
-      <div class="financials__rows">
-        @for (row of costRows; track row.label) {
-          <div class="financials__row" [class]="'financials__row--' + row.type">
-            <span class="financials__row-label">{{ row.label }}</span>
-            <span class="financials__row-value">{{ row.value }}</span>
-          </div>
-        }
-      </div>
+    <div class="financials__values">
+      @for (v of values; track v.title) {
+        <div class="financials__value">
+          <div class="financials__value-icon"><app-icon [name]="v.icon" /></div>
+          <h3>{{ v.title }}</h3>
+          <p>{{ v.description }}</p>
+        </div>
+      }
     </div>
 
-    <div class="financials__note">
-      <span>ℹ️</span>
-      Benefícios incluem: economia em vistorias manuais (R$ 420k/ano), prevenção de danos ao pavimento (R$ 300k/ano)
-      e eficiência na manutenção da frota das concessionárias (R$ 240k/ano).
-    </div>
+    <p class="financials__note">
+      <app-icon name="layers" />
+      <span>
+        Cobrança por km de malha monitorada por ano, com frequência garantida em contrato e hardware,
+        manutenção e atualizações incluídos. A proposta é dimensionada com os traçados das linhas e a
+        malha viária de cada cidade.
+      </span>
+    </p>
   </div>
 </section>
