@@ -226,6 +226,16 @@
     &::-webkit-scrollbar-thumb { background: $color-border; border-radius: 2px; }
   }
 
+  &__source {
+    margin-top: $spacing-sm;
+    font-size: 12px;
+    line-height: 1.5;
+    color: $color-text-muted;
+    opacity: 0.85;
+  }
+
+  // Contêiner visual. Os dois controles dentro dele são os elementos
+  // interativos; o chip em si não recebe mais clique.
   &__route-chip {
     display: flex;
     align-items: center;
@@ -235,12 +245,8 @@
     border: 1px solid $color-border;
     border-left: 3px solid var(--rc, #888);
     border-radius: $radius-full;
-    font-size: 11px;
-    font-weight: 600;
     color: $color-text-dark;
-    cursor: pointer;
     transition: all $transition-fast;
-    font-family: $font-primary;
     min-width: 56px;
 
     &:hover {
@@ -251,6 +257,20 @@
     }
 
     &--hidden { opacity: 0.35; }
+  }
+
+  &__route-go {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    color: inherit;
+    font-family: $font-primary;
+    font-size: 11px;
+    font-weight: 600;
   }
 
   &__route-swatch {
