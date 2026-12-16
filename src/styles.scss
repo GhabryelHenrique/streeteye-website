@@ -100,6 +100,30 @@ body {
     }
   }
 
+  // Usados nas páginas de software e hardware; até aqui não existiam e os
+  // botões saíam como link azul padrão.
+  &--accent {
+    background: $color-accent;
+    color: $color-primary-dark;
+
+    &:hover {
+      background: $color-accent-light;
+      transform: translateY(-2px);
+    }
+  }
+
+  &--outline-light {
+    background: transparent;
+    color: $color-text-light;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+
+    &:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: rgba(255, 255, 255, 0.6);
+      transform: translateY(-2px);
+    }
+  }
+
   &--outline {
     background: transparent;
     color: $color-primary;
