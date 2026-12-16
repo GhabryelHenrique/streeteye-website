@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://streeteye.com.br/sitemap.xml
