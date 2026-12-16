@@ -1,59 +1,39 @@
-# StreeteyeWebsite
+# StreetEye AI — site institucional
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.3.
+Site de [streeteye.com.br](https://streeteye.com.br). A StreetEye transforma a frota de ônibus
+que já circula pela cidade em sensores que mapeiam o pavimento toda semana, abrem ordens de
+serviço e conferem se cada reparo foi feito — com a IA rodando no próprio dispositivo, sem
+vídeos na nuvem.
 
-## Development server
+Angular 22 (componentes standalone), Leaflet para o mapa de Uberlândia, ícones
+[Lucide](https://lucide.dev) e testes com Vitest.
 
-To start a local development server, run:
-
-```bash
-ng serve
-```
-
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Rodar localmente
 
 ```bash
-ng generate component component-name
+npm install
+npm start        # http://localhost:4200
+npm test         # testes unitários (Vitest)
+npm run build    # build de produção em dist/streeteye-website/browser
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Publicação
+
+O site é servido pelo GitHub Pages a partir da branch `gh-pages`, no domínio `streeteye.com.br`.
+Para publicar a versão atual da `main`:
 
 ```bash
-ng generate --help
+npm run deploy
 ```
 
-## Building
+O script faz o build de produção, roda `scripts/pages-fallback.mjs` — que cria `software.html`,
+`hardware.html` e `404.html` a partir do `index.html`, para que links diretos para as rotas
+respondam com o app (o Pages é estático e não reescreve rotas de SPA) — e envia o resultado
+para a `gh-pages` com o `angular-cli-ghpages`, mantendo o `CNAME` do domínio.
 
-To build the project run:
+## Dados do mapa
 
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+`public/gtfs/routes.json` traz os traçados das 131 linhas de ônibus de Uberlândia, obtidos do
+serviço de roteirização do transporte público e simplificados com `scripts/simplify_routes.py`.
+Servem para ilustrar a cobertura e não constituem base oficial da SETTRAN. A camada de mapa é
+do [OpenStreetMap](https://www.openstreetmap.org/copyright).
