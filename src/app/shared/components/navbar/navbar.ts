@@ -1,6 +1,8 @@
 import { Component, HostListener, signal, inject, ChangeDetectionStrategy } from '@angular/core';
 import { RouterLink, Router } from '@angular/router';
 
+import { SectionNav } from '../../../core/services/section-nav';
+
 @Component({
   selector: 'app-navbar',
   imports: [RouterLink],
@@ -10,6 +12,7 @@ import { RouterLink, Router } from '@angular/router';
 })
 export class NavbarComponent {
   private readonly router = inject(Router);
+  private readonly sectionNav = inject(SectionNav);
 
   readonly scrolled    = signal(false);
   readonly menuOpen    = signal(false);
@@ -25,14 +28,9 @@ export class NavbarComponent {
   openDropdown(): void  { this.dropdownOpen.set(true); }
   closeDropdown(): void { this.dropdownOpen.set(false); }
 
-  /** Scroll to a section on home, or navigate home + fragment from sub-pages. */
   goTo(id: string): void {
     this.closeMenu();
-    if (this.router.url === '/') {
-      document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    } else {
-      this.router.navigate(['/'], { fragment: id });
-    }
+    this.sectionNav.goTo(id);
   }
 
   goHome(): void {

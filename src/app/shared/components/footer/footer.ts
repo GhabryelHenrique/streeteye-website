@@ -1,5 +1,7 @@
-import { Component, ChangeDetectionStrategy } from '@angular/core';
+import { Component, ChangeDetectionStrategy, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
+
+import { SectionNav } from '../../../core/services/section-nav';
 
 @Component({
   selector: 'app-footer',
@@ -9,5 +11,11 @@ import { RouterLink } from '@angular/router';
   styleUrl: './footer.scss',
 })
 export class FooterComponent {
+  private readonly sectionNav = inject(SectionNav);
+
   readonly year = new Date().getFullYear();
+
+  goTo(id: string): void {
+    this.sectionNav.goTo(id);
+  }
 }

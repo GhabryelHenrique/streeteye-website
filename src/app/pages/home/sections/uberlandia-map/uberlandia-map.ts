@@ -1,14 +1,17 @@
 import {
   Component,
-  AfterViewInit,
   OnDestroy,
   signal,
   inject,
   ElementRef,
   viewChild,
+  afterNextRender,
   ChangeDetectionStrategy
 } from '@angular/core';
-import * as L from 'leaflet';
+// `import type` some na compilação. O Leaflet toca `window` já no topo do
+// módulo, então importá-lo de verdade aqui quebraria o prerender em Node; o
+// carregamento real acontece dentro de afterNextRender, que só roda no browser.
+import type * as LeafletNS from 'leaflet';
 import { Subscription } from 'rxjs';
 import { BusRoutesService } from '../../../../core/services/bus-routes.service';
 import { BusRoute } from '../../../../core/models/bus-route.model';
@@ -37,7 +40,7 @@ const TERMINALS: Terminal[] = [
   changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './uberlandia-map.scss',
 })
-export class UberlandiaMapComponent implements AfterViewInit, OnDestroy {
+export class UberlandiaMapComponent implements OnDestroy {
   private readonly mapService = inject(BusRoutesService);
   private readonly mapContainer = viewChild.required<ElementRef<HTMLDivElement>>('mapContainer');
 
@@ -45,16 +48,23 @@ export class UberlandiaMapComponent implements AfterViewInit, OnDestroy {
   readonly loading = signal(true);
   readonly error   = signal(false);
 
-  private map?: L.Map;
-  private polylines = new Map<number, L.Polyline>();
+  private L!: typeof LeafletNS;
+  private map?: LeafletNS.Map;
+  private polylines = new Map<number, LeafletNS.Polyline>();
   private sub?: Subscription;
 
-  ngAfterViewInit(): void {
-    setTimeout(() => {
+  constructor() {
+    // afterNextRender só executa no browser e depois do DOM pintado, então
+    // substitui o par ngAfterViewInit + setTimeout(150) que existia aqui para
+    // dar tempo ao container do mapa.
+    afterNextRender(async () => {
+      const mod = await import('leaflet');
+      this.L = ((mod as unknown as { default?: typeof LeafletNS }).default ?? mod) as typeof LeafletNS;
+
       this.initMap();
       this.map?.invalidateSize();
       this.loadRoutes();
-    }, 150);
+    });
   }
 
   ngOnDestroy(): void {
@@ -67,14 +77,14 @@ export class UberlandiaMapComponent implements AfterViewInit, OnDestroy {
   // ---------------------------------------------------------------------------
 
   private initMap(): void {
-    this.map = L.map(this.mapContainer().nativeElement, {
+    this.map = this.L.map(this.mapContainer().nativeElement, {
       center: [-18.9186, -48.2769],
       zoom: 12,
       zoomControl: true,
       preferCanvas: true,   // canvas renderer — muito mais rápido para 131 polylines
     });
 
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+    this.L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
       attribution:
         '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap</a> ' +
         '&copy; <a href="https://carto.com/attributions" target="_blank">CARTO</a>',
@@ -92,14 +102,14 @@ export class UberlandiaMapComponent implements AfterViewInit, OnDestroy {
           `<span class="umap__terminal-pin__label">${terminal.name.replace('Terminal ', '')}</span>` +
         `</div>`;
 
-      const icon = L.divIcon({
+      const icon = this.L.divIcon({
         html,
         className: '',
         iconSize: [0, 0],
         iconAnchor: [0, 0],
       });
 
-      L.marker(terminal.position, { icon, zIndexOffset: 1000 })
+      this.L.marker(terminal.position, { icon, zIndexOffset: 1000 })
         .addTo(this.map!)
         .bindPopup(
           `<div class="umap__popup">` +
@@ -132,7 +142,7 @@ export class UberlandiaMapComponent implements AfterViewInit, OnDestroy {
 
   private renderPolylines(routes: BusRoute[]): void {
     for (const route of routes) {
-      const line = L.polyline(route.coordinates as [number, number][], {
+      const line = this.L.polyline(route.coordinates as [number, number][], {
         color:   route.color,
         weight:  2.5,
         opacity: 0.75,

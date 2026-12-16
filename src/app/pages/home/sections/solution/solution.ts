@@ -41,7 +41,7 @@ export class SolutionComponent {
       title: 'IA processa na borda',
       description: 'Edge AI — sem vídeo saindo do veículo',
       detail:
-        'Rede neural convolucional analisa 30 quadros/s localmente. Imagens de pedestres e placas são descartadas no próprio dispositivo. Conformidade LGPD por arquitetura.',
+        'Rede neural convolucional analisa o fluxo de vídeo localmente e decide no próprio dispositivo. Rostos são borrados e as imagens comuns descartadas na memória volátil, sem nunca sair do veículo. Conformidade LGPD por arquitetura.',
     },
     {
       number: '03',

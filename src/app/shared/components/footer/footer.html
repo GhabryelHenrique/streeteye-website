@@ -10,17 +10,17 @@
       <ul>
         <li><a routerLink="/software">Software</a></li>
         <li><a routerLink="/hardware">Hardware</a></li>
-        <li><a href="#tecnologia">Tecnologia</a></li>
-        <li><a href="#piloto">Proposta de Piloto</a></li>
+        <li><button type="button" (click)="goTo('tecnologia')">Tecnologia</button></li>
+        <li><button type="button" (click)="goTo('piloto')">Proposta de Piloto</button></li>
       </ul>
     </div>
 
     <div class="footer__links">
       <h4>Empresa</h4>
       <ul>
-        <li><a href="#mapa">Mapa de Uberlândia</a></li>
-        <li><a href="#roadmap">Roadmap</a></li>
-        <li><a href="#contato">Contato</a></li>
+        <li><button type="button" (click)="goTo('mapa')">Mapa de Uberlândia</button></li>
+        <li><button type="button" (click)="goTo('roadmap')">Roadmap</button></li>
+        <li><button type="button" (click)="goTo('contato')">Contato</button></li>
       </ul>
     </div>
 

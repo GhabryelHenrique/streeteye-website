@@ -57,7 +57,11 @@
       gap: $spacing-sm;
     }
 
-    a {
+    // Os atalhos para seções são <button>, não <a>: as seções só existem na
+    // home, e a partir de /software ou /hardware é preciso navegar antes de
+    // rolar. Ficam visualmente idênticos aos links de rota.
+    a,
+    button {
       color: rgba($color-text-light, 0.75);
       text-decoration: none;
       font-size: 14px;
@@ -66,6 +70,15 @@
       &:hover {
         color: $color-text-white;
       }
+    }
+
+    button {
+      background: none;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+      text-align: left;
+      font-family: $font-primary;
     }
   }
 

@@ -12,10 +12,11 @@
       </h1>
       <p class="sw-hero__subtitle">
         Pipeline completo de visão computacional e machine learning embarcado nos ônibus —
-        detecção, compressão e transmissão de anomalias em menos de 1 segundo, sem vídeo na nuvem.
+        a anomalia é detectada e classificada no próprio dispositivo, e só o evento viaja.
+        Nenhum vídeo vai para a nuvem.
       </p>
       <div class="sw-hero__ctas">
-        <a class="btn btn--primary" (click)="null" routerLink="/" [queryParams]="{}" fragment="contato">
+        <a class="btn btn--primary" routerLink="/" fragment="contato">
           Agendar demonstração
         </a>
         <a class="btn btn--outline-light" routerLink="/hardware">Ver Hardware →</a>
@@ -30,7 +31,8 @@
       <p class="sw-eyebrow">Como funciona</p>
       <h2 class="section-title">Pipeline de dados em 4 etapas</h2>
       <p class="section-subtitle">
-        Do sensor à prefeitura em menos de 1 segundo, sem armazenar ou transmitir vídeo.
+        Do sensor à prefeitura sem armazenar ou transmitir vídeo: a decisão acontece na
+        borda, e o que trafega é um evento de ~1 KB.
       </p>
 
       <div class="sw-pipeline">
@@ -49,9 +51,10 @@
           <div class="sw-pipeline__body">
             <h3>2. Inferência Edge</h3>
             <p>
-              Modelo de visão computacional (ONNX quantizado) classifica anomalias
-              (<strong>buracos, afundamentos, remendos</strong>) diretamente no dispositivo,
-              sem enviar frames para a nuvem.
+              Modelo de visão computacional classifica anomalias de pavimento
+              (<strong>buracos e trincas</strong>) diretamente no dispositivo,
+              sem enviar frames para a nuvem. Sinalização vertical e horizontal
+              entram nas fases seguintes do roadmap.
             </p>
           </div>
         </div>
@@ -94,10 +97,10 @@
           <div class="sw-tech-card__icon">⚡</div>
           <h3>Inferência em tempo real</h3>
           <ul>
-            <li>ONNX Runtime com quantização INT8</li>
-            <li>Aceleração via GPU/NPU embarcada</li>
-            <li>Latência &lt; 80 ms por frame</li>
-            <li>Modelo treinado em dados de vias brasileiras</li>
+            <li>ONNX Runtime com quantização INT8 <app-meta-badge /></li>
+            <li>Aceleração via GPU/NPU embarcada <app-meta-badge /></li>
+            <li>Latência &lt; 80 ms por frame <app-meta-badge /></li>
+            <li>Treinado em bases públicas de vias, incluindo rodovias brasileiras do DNIT</li>
           </ul>
         </div>
 
@@ -105,7 +108,7 @@
           <div class="sw-tech-card__icon">🛰️</div>
           <h3>Localização & telemetria</h3>
           <ul>
-            <li>GPS GNSS com precisão de 2,5 m CEP</li>
+            <li>GPS GNSS com precisão de 2,5 m CEP <app-meta-badge /></li>
             <li>Fusão de dados com odômetro e IMU</li>
             <li>Mapeamento por segmento de via (OSM)</li>
             <li>Sincronização NTP para timestamp preciso</li>
@@ -161,7 +164,7 @@
             <li>Inferência local — vídeo nunca sai do dispositivo</li>
             <li>Custo de banda ~200× menor (JSON vs. vídeo)</li>
             <li>LGPD nativo: nenhum dado pessoal transmitido</li>
-            <li>Alerta gerado em &lt; 1 segundo após anomalia</li>
+            <li>Anomalia decidida na borda; evento entregue em até 60 s <app-meta-badge /></li>
             <li>Operação offline com buffer e reenvio automático</li>
           </ul>
         </div>
@@ -179,7 +182,7 @@
         municipal já em uso, sem substituir infraestrutura existente.
       </p>
 
-      <div class="sw-integrations">
+      <div class="sw-integrations sw-integrations--last">
         <div class="sw-integration-item">
           <span class="sw-integration-item__icon">🏛️</span>
           <span>Sistemas de OS da prefeitura</span>
@@ -205,6 +208,8 @@
           <span>Alertas por e-mail, SMS e webhook</span>
         </div>
       </div>
+
+      <app-meta-note />
     </div>
   </section>
 
