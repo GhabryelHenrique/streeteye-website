@@ -51,7 +51,8 @@
   }
 
   &__card-icon {
-    font-size: 32px;
+    font-size: 28px;
+    color: $color-accent;
     margin-bottom: $spacing-md;
     line-height: 1;
   }
@@ -182,7 +183,8 @@
   }
 
   &__arch-icon {
-    font-size: 36px;
+    font-size: 30px;
+    color: $color-accent;
     margin-bottom: $spacing-sm;
   }
 

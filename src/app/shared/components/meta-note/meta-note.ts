@@ -9,7 +9,7 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
       <strong>Sobre os valores marcados como <span class="meta-note__tag">meta</span>:</strong>
       são alvos de projeto do dispositivo embarcado, definidos na especificação técnica e
       ainda não medidos em operação real. Os valores medidos serão publicados ao final do
-      piloto de 90 dias. Números sem marcação descrevem o que a solução já faz hoje.
+      piloto. Números sem marcação descrevem o que a solução já faz hoje.
     </p>
   `,
   styles: `

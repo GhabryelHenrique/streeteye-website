@@ -15,6 +15,13 @@ import type * as LeafletNS from 'leaflet';
 import { Subscription } from 'rxjs';
 import { BusRoutesService } from '../../../../core/services/bus-routes.service';
 import { BusRoute } from '../../../../core/models/bus-route.model';
+import { Icon } from '../../../../shared/components/icon/icon';
+import { Bus } from 'lucide-static';
+
+// Ícone dos terminais: o HTML do pino é gerado pelo Leaflet, fora do Angular,
+// então o SVG entra como string (com tamanho fixo) em vez de <app-icon>.
+const BUS_SVG = (size: number) =>
+  Bus.replace('width="24"', `width="${size}"`).replace('height="24"', `height="${size}"`);
 
 interface Terminal {
   position: [number, number];
@@ -35,12 +42,23 @@ const TERMINALS: Terminal[] = [
 
 @Component({
   selector: 'app-uberlandia-map',
-  imports: [],
+  imports: [Icon],
   templateUrl: './uberlandia-map.html',
   changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './uberlandia-map.scss',
 })
 export class UberlandiaMapComponent implements OnDestroy {
+  /**
+   * Cobertura da malha de ônibus por número de linhas instrumentadas: células de
+   * ~22 m sobre os traçados de public/gtfs/routes.json, escolhendo as linhas na
+   * ordem em que mais acrescentam via nova (cálculo do plano de negócios v1.1).
+   */
+  readonly coverage = [
+    { lines: 21, pct: 50 },
+    { lines: 58, pct: 80 },
+    { lines: 94, pct: 95 },
+  ];
+
   private readonly mapService = inject(BusRoutesService);
   private readonly mapContainer = viewChild.required<ElementRef<HTMLDivElement>>('mapContainer');
 
@@ -84,10 +102,11 @@ export class UberlandiaMapComponent implements OnDestroy {
       preferCanvas: true,   // canvas renderer — muito mais rápido para 131 polylines
     });
 
-    this.L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+    // Tiles padrão do OpenStreetMap, escurecidos por CSS (styles.scss). A CARTO
+    // passou a exigir chave de API e marcava "API KEY REQUIRED" em cada tile.
+    this.L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
       attribution:
-        '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap</a> ' +
-        '&copy; <a href="https://carto.com/attributions" target="_blank">CARTO</a>',
+        '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap</a>',
       maxZoom: 19,
     }).addTo(this.map);
 
@@ -98,7 +117,7 @@ export class UberlandiaMapComponent implements OnDestroy {
     for (const terminal of TERMINALS) {
       const html =
         `<div class="umap__terminal-pin">` +
-          `<div class="umap__terminal-pin__dot">🚉</div>` +
+          `<div class="umap__terminal-pin__dot">${BUS_SVG(18)}</div>` +
           `<span class="umap__terminal-pin__label">${terminal.name.replace('Terminal ', '')}</span>` +
         `</div>`;
 
@@ -113,7 +132,7 @@ export class UberlandiaMapComponent implements OnDestroy {
         .addTo(this.map!)
         .bindPopup(
           `<div class="umap__popup">` +
-            `<div class="umap__popup__icon">🚉</div>` +
+            `<div class="umap__popup__icon">${BUS_SVG(22)}</div>` +
             `<strong>${terminal.name}</strong>` +
             `<p>${terminal.address}</p>` +
           `</div>`,

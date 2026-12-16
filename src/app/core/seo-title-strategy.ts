@@ -2,7 +2,7 @@ import { DOCUMENT, Injectable, inject } from '@angular/core';
 import { Meta, Title } from '@angular/platform-browser';
 import { RouterStateSnapshot, TitleStrategy } from '@angular/router';
 
-const ORIGIN = 'https://streeteye.ai';
+const ORIGIN = 'https://streeteye.com.br';
 
 /**
  * Mantém title, description, Open Graph e canonical em sincronia com a rota.

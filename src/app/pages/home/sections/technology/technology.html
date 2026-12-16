@@ -2,17 +2,17 @@
   <div class="container">
     <div class="technology__header">
       <p class="technology__eyebrow">Tecnologia</p>
-      <h2 class="section-title">Por que <span class="accent">Edge AI</span> muda o jogo</h2>
+      <h2 class="section-title">Frequência e fiscalização, <span class="accent">a custo de km</span></h2>
       <p class="section-subtitle">
-        Ao contrário de soluções que filmam tudo e processam em servidores, StreetEye decide no próprio
-        dispositivo. Só o conhecimento estruturado viaja pela rede.
+        A frota que já roda passa nas mesmas vias toda semana, e a IA decide no próprio dispositivo.
+        Só o conhecimento estruturado viaja pela rede.
       </p>
     </div>
 
     <div class="technology__cards">
       @for (diff of differentiators; track diff.badge) {
         <div class="technology__card">
-          <div class="technology__card-icon">{{ diff.icon }}</div>
+          <div class="technology__card-icon"><app-icon [name]="diff.icon" /></div>
           <div class="technology__card-badge">{{ diff.badge }}</div>
           <h3 class="technology__card-title">{{ diff.title }}</h3>
           <p class="technology__card-desc">{{ diff.description }}</p>
@@ -26,7 +26,7 @@
         @for (item of detectionItems; track item.category) {
           <div
             class="technology__detection-item"
-            [class.technology__detection-item--roadmap]="item.phase !== 'Em operação'"
+            [class.technology__detection-item--roadmap]="item.phase !== 'Piloto'"
           >
             <span class="technology__detection-category">
               {{ item.category }}
@@ -40,27 +40,27 @@
 
     <div class="technology__arch">
       <div class="technology__arch-step">
-        <div class="technology__arch-icon">📷</div>
+        <div class="technology__arch-icon"><app-icon name="camera" /></div>
         <div class="technology__arch-label">Edge<br />(no ônibus)</div>
-        <p>Câmera + IMU + GPS<br />inferência local</p>
+        <p>Câmera + IMU + GPS<br />1 quadro a cada ~4 m</p>
       </div>
       <div class="technology__arch-arrow">→</div>
       <div class="technology__arch-step">
-        <div class="technology__arch-icon">📡</div>
-        <div class="technology__arch-label">Telemetria<br />4G/5G</div>
-        <p>~1 KB por evento<br />MQTT sobre TLS</p>
+        <div class="technology__arch-icon"><app-icon name="radio" /></div>
+        <div class="technology__arch-label">Telemetria<br />4G</div>
+        <p>~1 KB por evento<br />HTTPS em lote</p>
       </div>
       <div class="technology__arch-arrow">→</div>
       <div class="technology__arch-step">
-        <div class="technology__arch-icon">⚙️</div>
+        <div class="technology__arch-icon"><app-icon name="server" /></div>
         <div class="technology__arch-label">Backend<br />NestJS</div>
-        <p>Fusão, scoring<br />e deduplicação</p>
+        <p>Fusão de passagens<br />e nota por trecho</p>
       </div>
       <div class="technology__arch-arrow">→</div>
       <div class="technology__arch-step">
-        <div class="technology__arch-icon">🏛️</div>
-        <div class="technology__arch-label">Prefeitura<br />Dashboard</div>
-        <p>Mapa de calor<br />+ ordens de serviço</p>
+        <div class="technology__arch-icon"><app-icon name="landmark" /></div>
+        <div class="technology__arch-label">Prefeitura<br />Painel</div>
+        <p>Mapa de condição, O.S.<br />e reparo conferido</p>
       </div>
     </div>
   </div>

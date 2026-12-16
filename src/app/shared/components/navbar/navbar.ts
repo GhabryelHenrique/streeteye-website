@@ -2,10 +2,11 @@ import { Component, HostListener, signal, inject, ChangeDetectionStrategy } from
 import { RouterLink, Router } from '@angular/router';
 
 import { SectionNav } from '../../../core/services/section-nav';
+import { Icon } from '../icon/icon';
 
 @Component({
   selector: 'app-navbar',
-  imports: [RouterLink],
+  imports: [RouterLink, Icon],
   templateUrl: './navbar.html',
   changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './navbar.scss',

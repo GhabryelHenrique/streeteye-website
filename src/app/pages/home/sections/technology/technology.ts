@@ -1,7 +1,9 @@
 import { Component, ChangeDetectionStrategy } from '@angular/core';
 
+import { Icon, IconName } from '../../../../shared/components/icon/icon';
+
 interface Differentiator {
-  icon: string;
+  icon: IconName;
   badge: string;
   title: string;
   description: string;
@@ -10,8 +12,8 @@ interface Differentiator {
 interface DetectionItem {
   category: string;
   examples: string;
-  /** Fase do roadmap de detecção definido no documento técnico. */
-  phase: 'Em operação' | 'Fase 2' | 'Fase 3';
+  /** Fase do roadmap de detecção definido no documento técnico (v1.1). */
+  phase: 'Piloto' | 'Fase 2' | 'Visão de futuro';
 }
 
 @Component({
@@ -19,51 +21,56 @@ interface DetectionItem {
   templateUrl: './technology.html',
   changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './technology.scss',
+  imports: [Icon],
 })
 export class TechnologyComponent {
+  /**
+   * O que diferencia: frequência e fiscalização. "Edge = LGPD" continua aqui,
+   * mas como requisito atendido — concorrentes europeus operam sob o GDPR
+   * enviando imagem anonimizada para a nuvem, então não é exclusividade.
+   */
   readonly differentiators: Differentiator[] = [
     {
-      icon: '🎥',
-      badge: '0 VÍDEOS NA NUVEM',
-      title: 'Edge AI, não cloud',
+      icon: 'calendar',
+      badge: '52 ATUALIZAÇÕES/ANO',
+      title: 'Frequência semanal',
       description:
-        'O processamento pesado ocorre no ônibus. A IA decide no dispositivo e descarta imagens de pedestres e placas localmente — largura de banda e custos de nuvem caem drasticamente.',
+        'Plataformas de referência entregam um ou dois levantamentos por ano. A StreetEye passa nas mesmas vias toda semana — e nos corredores, todo dia. O defeito aparece quando surge.',
     },
     {
-      icon: '🛡️',
+      icon: 'search-check',
+      badge: 'FISCALIZAÇÃO',
+      title: 'Cada reparo conferido',
+      description:
+        'Cada ordem de serviço fechada é verificada nas passagens seguintes: o reparo pago foi feito? Durou quanto? Uma base objetiva para medir e glosar contratos de conservação.',
+    },
+    {
+      icon: 'shield',
       badge: 'LGPD NATIVO',
       title: 'Privacidade por arquitetura',
       description:
-        'Imagens comuns são descartadas na memória volátil após a inferência. Nenhuma foto de cidadão é transmitida. A conformidade é uma propriedade arquitetural, não uma camada adicional.',
+        'A IA roda no ônibus e descarta as imagens comuns na memória. Quando uma foto do defeito acompanha o alerta, rostos e placas são borrados ainda no aparelho.',
     },
     {
-      icon: '🚌',
-      badge: 'FROTA COMO PLATAFORMA',
-      title: 'Cobertura diária sem custo extra',
+      icon: 'layers',
+      badge: 'DADO COMO SERVIÇO',
+      title: 'Cobrança por km, não por software',
       description:
-        'Os ônibus já circulam pela cidade. StreetEye usa essa infraestrutura existente para cobrir as vias todos os dias, sem veículo de pesquisa dedicado ou equipe em campo.',
-    },
-    {
-      icon: '📊',
-      badge: 'DATA AS A SERVICE',
-      title: 'Assinatura de dados, não software',
-      description:
-        'O município assina um inventário vivo da malha viária, atualizado semanalmente. Não é uma licença de software para preencher manualmente — é inteligência georreferenciada entregue.',
+        'O município assina a condição da malha por km monitorado, com frequência garantida em contrato — não uma licença para preencher à mão. Hardware, manutenção e modelo incluídos.',
     },
   ];
 
   /**
-   * O modelo em operação tem duas classes: buraco e dano de pavimento (trincas).
-   * As demais categorias são o roadmap de detecção do documento técnico e só
-   * entram quando houver base anotada para elas — hoje não há fonte pública que
-   * anote sinalização, e misturar diluiria as duas classes que a prefeitura
-   * realmente usa para abrir ordem de serviço.
+   * O modelo tem duas classes: buraco e dano de pavimento (trincas). As demais
+   * categorias só entram quando houver base anotada para elas — nenhuma fonte
+   * pública anota sinalização, e misturar diluiria as duas classes que a
+   * prefeitura usa para abrir ordem de serviço.
    */
   readonly detectionItems: DetectionItem[] = [
     {
       category: 'Pavimento',
       examples: 'Buracos e trincas (longitudinais, transversais e couro de jacaré)',
-      phase: 'Em operação',
+      phase: 'Piloto',
     },
     {
       category: 'Sinalização horizontal',
@@ -72,13 +79,13 @@ export class TechnologyComponent {
     },
     {
       category: 'Sinalização vertical',
-      examples: 'Placas apagadas, tombadas, obstruídas por vegetação',
-      phase: 'Fase 2',
+      examples: 'Placas danificadas, tombadas ou encobertas por vegetação',
+      phase: 'Visão de futuro',
     },
     {
-      category: 'Elementos de tráfego',
-      examples: 'Semáforos inoperantes, obstáculos e bocas de lobo obstruídas',
-      phase: 'Fase 3',
+      category: 'Outros ativos urbanos',
+      examples: 'Iluminação pública, bocas de lobo obstruídas, vegetação sobre a via',
+      phase: 'Visão de futuro',
     },
   ];
 }

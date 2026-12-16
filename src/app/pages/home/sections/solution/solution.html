@@ -2,7 +2,7 @@
   <div class="container">
     <div class="solution__header">
       <p class="solution__eyebrow">Como Funciona</p>
-      <h2 class="section-title">Quatro passos para transformar<br /><span class="accent">ônibus em detectores de vias</span></h2>
+      <h2 class="section-title">Cinco passos para transformar<br /><span class="accent">ônibus em detectores de vias</span></h2>
       <p class="section-subtitle">
         Sem veículo de pesquisa dedicado. Sem equipe em campo. O mapa se atualiza sozinho, a cada passagem de ônibus.
       </p>
@@ -16,7 +16,7 @@
             <div class="solution__step-line"></div>
           </div>
           <div class="solution__step-content">
-            <div class="solution__step-icon">{{ step.icon }}</div>
+            <div class="solution__step-icon"><app-icon [name]="step.icon" /></div>
             <div class="solution__step-text">
               <h3>{{ step.title }}</h3>
               <p class="solution__step-description">{{ step.description }}</p>

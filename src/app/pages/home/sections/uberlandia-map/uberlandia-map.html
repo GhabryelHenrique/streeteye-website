@@ -4,9 +4,19 @@
       <p class="umap__eyebrow">Mapa de Uberlândia</p>
       <h2 class="section-title">Rotas de ônibus de <span class="accent">Uberlândia</span></h2>
       <p class="section-subtitle">
-        131 linhas do transporte público municipal — corredores onde StreetEye monitoraria
-        o estado das vias diariamente. Clique em uma linha para navegar.
+        As 131 linhas do transporte público passam por 1.124 km de vias únicas. Com dispositivos em
+        rodízio entre as linhas, toda essa malha é vista a cada semana — e os corredores, todos os
+        dias. Clique em uma linha para navegar.
       </p>
+      <div class="umap__coverage" aria-label="Cobertura da malha por número de linhas instrumentadas">
+        @for (c of coverage; track c.lines) {
+          <div class="umap__coverage-item">
+            <strong>{{ c.lines }} linhas</strong>
+            <div class="umap__coverage-track"><div class="umap__coverage-fill" [style.width.%]="c.pct"></div></div>
+            <span>{{ c.pct }}% da malha</span>
+          </div>
+        }
+      </div>
       <p class="umap__source">
         Traçados obtidos do serviço de roteirização do transporte público de Uberlândia.
         Dados de referência para ilustração da cobertura; não constituem base oficial da SETTRAN.
@@ -26,7 +36,7 @@
 
     @if (error()) {
       <div class="umap__overlay umap__overlay--error">
-        <span>⚠️</span>
+        <app-icon name="alert" />
         <span>Não foi possível carregar as rotas</span>
       </div>
     }
@@ -42,7 +52,6 @@
       </div>
       <span class="umap__legend-source">
         &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>
-        &amp; <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a>
       </span>
     </div>
   </div>
@@ -50,7 +59,7 @@
   <div class="container">
     <div class="umap__routes-header">
       <span class="umap__routes-count">{{ routes().length }} linhas</span>
-      <span class="umap__routes-hint">Clique para centralizar · 👁 para ocultar</span>
+      <span class="umap__routes-hint">Clique para centralizar · olho para ocultar</span>
     </div>
 
     <div class="umap__routes">
@@ -80,7 +89,7 @@
             [attr.aria-pressed]="route.visible"
             [attr.aria-label]="(route.visible ? 'Ocultar' : 'Mostrar') + ' a linha ' + route.ref"
             (click)="toggleRoute(route)"
-          >{{ route.visible ? '👁' : '🚫' }}</button>
+          ><app-icon name="eye" /></button>
         </div>
       }
     </div>

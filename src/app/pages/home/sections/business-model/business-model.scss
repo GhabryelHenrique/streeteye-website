@@ -104,7 +104,8 @@
   }
 
   &__card-icon {
-    font-size: 36px;
+    font-size: 32px;
+    color: $color-accent;
     margin-bottom: $spacing-md;
     margin-top: $spacing-sm;
     line-height: 1;
@@ -129,68 +130,4 @@
     border-radius: 0 $radius-sm $radius-sm 0;
   }
 
-  &__projection {
-    background: $color-bg-white;
-    border: 1px solid $color-border;
-    border-radius: $radius-lg;
-    padding: $spacing-xl;
-
-    h3 {
-      font-size: 14px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      color: $color-text-muted;
-      margin-bottom: $spacing-xl;
-    }
-  }
-
-  &__projection-rows {
-    display: flex;
-    flex-direction: column;
-    gap: $spacing-md;
-  }
-
-  &__projection-row {
-    display: grid;
-    grid-template-columns: 60px 200px 1fr auto;
-    align-items: center;
-    gap: $spacing-md;
-
-    @media (max-width: $bp-md) {
-      grid-template-columns: 60px 1fr auto;
-
-      .bmodel__projection-bar {
-        display: none;
-      }
-    }
-  }
-
-  &__projection-period {
-    font-size: 13px;
-    font-weight: 800;
-    color: $color-primary;
-    white-space: nowrap;
-  }
-
-  &__projection-detail {
-    font-size: 13px;
-    color: $color-text-muted;
-    white-space: nowrap;
-  }
-
-  &__projection-bar {
-    height: 8px;
-    background: linear-gradient(90deg, $color-primary, $color-accent);
-    border-radius: $radius-full;
-    transition: width $transition-slow;
-  }
-
-  &__projection-value {
-    font-size: 15px;
-    font-weight: 800;
-    color: $color-text-dark;
-    white-space: nowrap;
-    text-align: right;
-  }
 }

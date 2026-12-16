@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://streeteye.ai/sitemap.xml
+Sitemap: https://streeteye.com.br/sitemap.xml

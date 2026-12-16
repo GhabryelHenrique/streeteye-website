@@ -34,6 +34,6 @@ import { ChangeDetectionStrategy, Component, input } from '@angular/core';
 })
 export class MetaBadge {
   readonly title = input(
-    'Meta de projeto: valor-alvo de engenharia, a confirmar no piloto de 90 dias.',
+    'Meta de projeto: valor-alvo de engenharia, a confirmar no piloto.',
   );
 }

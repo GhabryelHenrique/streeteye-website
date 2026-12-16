@@ -1,5 +1,7 @@
 import { Component, ChangeDetectionStrategy } from '@angular/core';
 
+import { Icon } from '../../../../shared/components/icon/icon';
+
 interface PilotStep {
   number: string;
   title: string;
@@ -11,26 +13,31 @@ interface PilotStep {
   templateUrl: './pilot.html',
   changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './pilot.scss',
+  imports: [Icon],
 })
 export class PilotComponent {
+  /**
+   * O comodato gratuito da v1.0 deu lugar ao CPSI: o teste é remunerado e, se
+   * aprovado, a contratação segue sem nova licitação (LC 182/2021, arts. 14–15).
+   */
   readonly steps: PilotStep[] = [
     {
       number: '1',
-      title: 'Parceria tripartite',
+      title: 'Teste contratado (CPSI)',
       description:
-        'Operadora de transporte + Secretaria Municipal (Obras/Mobilidade/Inovação) + StreetEye. Hardware instalado em comodato por 90 dias — sem custo de aquisição para validação.',
+        'O Contrato Público para Solução Inovadora, do Marco Legal das Startups, permite um teste de até 12 meses. Aprovado o teste, o município contrata o fornecimento sem nova licitação.',
     },
     {
       number: '2',
-      title: 'Eixos estruturais primeiro',
+      title: 'Parceria com a operadora',
       description:
-        'Instalação nos ônibus dos corredores principais — João Naves de Ávila e Rondon Pacheco — onde o volume de dados maximiza a precisão do modelo de IA.',
+        'Cerca de 40 dispositivos em rodízio entre as linhas cobrem a malha de ônibus toda semana. Os corredores — João Naves de Ávila, Rondon Pacheco — são vistos todos os dias.',
     },
     {
       number: '3',
-      title: 'Caso de economia',
+      title: 'Caso de fiscalização',
       description:
-        'Medimos juntos a redução no tempo médio de resposta a buracos e a economia orçamentária gerada, criando a base para a proposta comercial definitiva.',
+        'Medimos juntos o tempo entre o defeito surgir e entrar na fila de reparo, e quantos reparos não duraram. É a base objetiva para o contrato definitivo.',
     },
   ];
 }
