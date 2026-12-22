@@ -4,9 +4,10 @@
 // Page wrapper
 // -------------------------------------------------------------------------
 
-.hw-page {
-  padding-top: 80px;
-}
+// Sem padding-top: o hero escuro passa por baixo do navbar transparente (ele já
+// reserva 120 px no topo). Com o padding, sobrava uma faixa branca atrás do
+// navbar e o logo e os links brancos sumiam.
+
 
 // -------------------------------------------------------------------------
 // Shared section styles
